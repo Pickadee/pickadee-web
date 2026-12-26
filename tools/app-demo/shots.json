@@ -2277,48 +2277,6 @@
    "id": 417,
    "name": "owl-3",
    "event": 4,
-   "burst": 122,
-   "at": "2026-02-19T21:10:01",
-   "ms": 494,
-   "file": "DSC06835.ARW",
-   "species": "african scops owl",
-   "p": null,
-   "eye": [
-    0.5546,
-    0.5068
-   ],
-   "box": [
-    0.4829,
-    0.4274,
-    0.7479,
-    0.871
-   ],
-   "edges": [],
-   "clipped": 5.325380764724678e-06,
-   "pick": false,
-   "rank": 3,
-   "reasons": [
-    "underexposed"
-   ],
-   "stars": 3,
-   "verdict": "unsure",
-   "why": [
-    "Eye at 40% of the pick's",
-    "Subject very dark"
-   ],
-   "iso": 12800,
-   "exposure": "1/640",
-   "fNumber": 6.3,
-   "focal": 600,
-   "eyeVsBest": 0.401,
-   "subjectVsBest": 0.534,
-   "eyeVsSubject": 1.097,
-   "subjectVsBackground": 2.596
-  },
-  {
-   "id": 418,
-   "name": "owl-4",
-   "event": 4,
    "burst": 123,
    "at": "2026-02-19T21:10:33",
    "ms": 622,
@@ -2355,8 +2313,8 @@
    "subjectVsBackground": 3.858
   },
   {
-   "id": 419,
-   "name": "owl-5",
+   "id": 418,
+   "name": "owl-4",
    "event": 4,
    "burst": 123,
    "at": "2026-02-19T21:10:35",

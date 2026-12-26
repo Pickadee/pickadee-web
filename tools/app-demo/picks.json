@@ -17,7 +17,7 @@
     { "name": "Day and night drive", "day": "2026-02-19", "country": "TZ", "cover": 17384, "scenes": [
       { "slug": "roller", "photos": [17213, 17214, 17215, 17216, 17217, 17218, 17219, 17220] },
       { "slug": "flamingos", "photos": [17896, 17897, 17898, 17906, 17853, 17855, 17848] },
-      { "slug": "owl", "start": "21:10", "photos": [17384, 17385, 17386, 17391, 17392],
+      { "slug": "owl", "start": "21:10", "photos": [17384, 17385, 17391, 17392],
         "species": { "name": "African scops owl", "scientific": "Otus senegalensis", "family": "Strigidae", "order": "Strigiformes", "class": "Aves", "fr": "Petit-duc africain", "zh": "非洲角鸮", "pinyin": "fēi zhōu jiǎo xiāo" } }
     ] },
     { "name": "Looking for cats", "day": "2026-02-23", "country": "TZ", "cover": 14499, "scenes": [

@@ -30,7 +30,7 @@ const HELP = [1024, 700];
 
 const SHOTS = [
   // The owls, as the demo's still picture: the size of the demo's own window, as a visitor's demo opens.
-  { name: "cull-demo", query: "?screen=cull&event=4", steps: ["wait:1500"] },
+  { name: "cull-demo", query: "?screen=cull&event=4&bursts", steps: ["wait:1500"] },
   // The page's top image: the pick of the first event's first burst in a small window, with the animal
   // and its eye marked (as in the app's README) and the photo zoomed on the animal with Ctrl+wheel
   // from its lower left corner, so the bird fills the view. Nothing is cropped: it is the window as it is.
@@ -50,7 +50,7 @@ const SHOTS = [
   { name: "help-settings", query: "?screen=cull&event=4", size: HELP, steps: ["wait:900", "click:Settings", "wait:900"] },
   { name: "help-import", query: "?screen=import", size: HELP, steps: ["wait:1200"] },
   // Every burst of the event accepted, then its rejects in the grid.
-  { name: "help-rejects", query: "?screen=cull&event=4", size: HELP, steps: ["wait:1000", ...Array(9).fill("key:ArrowUp"), "wait:300", ...Array(8).fill(["key:Enter", "wait:350"]).flat(), "key:g", "wait:700", "click:Rejected8", "wait:900"] },
+  { name: "help-rejects", query: "?screen=cull&event=4", size: HELP, steps: ["wait:1000", ...Array(9).fill("key:ArrowUp"), "wait:300", ...Array(8).fill(["key:Enter", "wait:350"]).flat(), "key:g", "wait:700", "click:Rejected7", "wait:900"] },
   { name: "help-lifelist", query: "?screen=lifelist", size: HELP, steps: ["wait:900"] },
 ];
 

@@ -7,7 +7,7 @@ description: They stay where they are until you move them to a _Rejects folder i
 
 Rejecting a photo only marks it. The file moves to a `_Rejects` folder inside its event when you press **Move N to _Rejects**.
 
-![The grid with Rejected chosen in the left column. The button at the bottom right says Move 8 to _Rejects.](/shots/help-rejects.webp)
+![The grid with Rejected chosen in the left column. The button at the bottom right says Move 7 to _Rejects.](/shots/help-rejects.webp)
 
 ## Where the folder is
 

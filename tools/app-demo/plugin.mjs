@@ -104,6 +104,8 @@ const edits = (demo) => ({
       'photos.length ? [{ event: 1, title: "Mangrove egrets", day: "2026-05-23", photos }] : [];',
       "[egrets, ...others].map((e) => ({ event: e.id, title: e.name, day: e.firstDay, photos: photos.filter((t) => demo.eventOf(t.id) === e.id) })).filter((g) => g.photos.length > 0);",
     ],
+    // Export lists photo programs only: the viewers that come with Windows are no place to send keepers.
+    ['  ["app:photos", "Photos", false],\n  ["app:photos legacy", "Photos Legacy", false],\n', ""],
     // No keeper has been to DxO or Lightroom before the visitor sends it there.
     ["const inLr = kept.filter((p) => p.id === 1).map((p) => p.id);", "const inLr: number[] = [];"],
     ["inLightroom: 230 }", "inLightroom: inLr.length }"],
@@ -180,8 +182,10 @@ const edits = (demo) => ({
   ],
   // The event name the import suggests is the demo's own.
   "ui/src/components/ImportPanel.svelte": [['"e.g. Mangrove egrets"', JSON.stringify(`e.g. ${FIRST_EVENT}`)]],
-  // A first visit has the photo's details open, as the site's picture of the demo shows them.
-  "ui/src/lib/layout.svelte.ts": [['localStorage.getItem(KEY) ?? "null"', "localStorage.getItem(KEY) ?? JSON.stringify({ v: LAYOUT_VERSION, inspHidden: false })"]],
+  // Every visit starts the same, with the photo's details open: a saved layout is not read, so Start again
+  // starts over. `&bursts` in the address opens the list of bursts too (the visitor's demo and its still
+  // picture); the other screenshots keep the app's own start, with that list folded.
+  "ui/src/lib/layout.svelte.ts": [['localStorage.getItem(KEY) ?? "null"', 'JSON.stringify({ v: LAYOUT_VERSION, inspHidden: false, railHidden: !new URLSearchParams(location.search).has("bursts") })']],
   "ui/src/views/Settings.svelte": [['" · developer server, mock data"', '" · web demo"']],
 });
 

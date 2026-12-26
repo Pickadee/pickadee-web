@@ -3,8 +3,8 @@
 import { useEffect, useRef, useState } from "react";
 import { Shot } from "./Shot";
 
-// The owls: a burst with its pick and two soft frames to compare (tools/app-demo/picks.json).
-const DEMO = "/app/index.html?screen=cull&event=4";
+// The owls: a burst with its pick and a soft frame to compare (tools/app-demo/picks.json).
+const DEMO = "/app/index.html?screen=cull&event=4&bursts";
 /** The app is laid out for a window at least this wide; a narrower box shows it scaled down. */
 const WIDTH = 1120;
 
