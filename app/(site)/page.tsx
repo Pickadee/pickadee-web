@@ -25,7 +25,7 @@ type Feature = [title: string, text: React.ReactNode];
 // Publish the round figure only, never the machine it was measured on.
 const TIME: Feature[] = [
   ["Skip the blurry ones", "Choose how sharp a frame must be against its burst’s best. Softer ones are already set aside when you open a burst, each marked with its reason."],
-  ["The sharpest eye comes first", <>Each burst opens on its best photo, so you stop comparing look-alikes. <kbd>Z</kbd> shows that eye at full size.</>],
+  ["The sharpest eye comes first", <>Each burst opens on its best photo, so you can stop playing spot the difference. <kbd>Z</kbd> shows that eye at full size.</>],
   ["One key per burst", <>Press <kbd>Enter</kbd> and the whole burst is sorted. <kbd>Shift</kbd> <kbd>K</kbd> keeps the photo you prefer and rejects the others. <kbd>Ctrl</kbd> <kbd>Z</kbd> takes a decision back.</>],
 ];
 
@@ -41,7 +41,7 @@ const SPACE: Feature[] = [
 const STEPS: [title: string, text: string, alt?: string][] = [
   ["Insert the card", "Pickadee sees it and counts what is new.", "Pickadee’s import panel: a card with 1,184 new photos, split by day, and the room left on the disk"],
   ["Import", "Each copy is read back and compared with the card’s file.", "The import running: 780 of 1,184 photos copied, 240 analysed, 8 minutes left"],
-  ["Back in the camera", "The checked photos are cleared from the card. Eject it and it is ready for the next outing."],
+  ["Back in the camera", "The checked photos are cleared from the card. Eject it and it is ready for the next 3,000."],
 ];
 
 const CARD: Feature[] = [
@@ -102,7 +102,7 @@ export default function Home() {
         <section className="open" id="top">
           <div className="open__pitch">
             <h1>Pick the <em>best</em>.<br />Delete the rest.</h1>
-            <p>You come home with 3,000 wildlife photos. Half an hour later, Pickadee has picked the best ones. You delete the rest when you are sure, and get 125&nbsp;GB back.</p>
+            <p>You come home with 3,000 wildlife photos. You import them, get a coffee, and Pickadee has already picked the best ones. You delete the rest and get your precious storage back.</p>
             <div className="actions">
               {release.live ? (
                 <a className="button" href={release.url}><Down />Download for Windows</a>
@@ -121,7 +121,7 @@ export default function Home() {
         <section className="time" id="features">
           <div className="wrap split">
             <h2>3,000 photos, sorted in about <em>half an hour</em>.</h2>
-            <p>Each photo is checked for focus and exposure, and you can start culling before the last one is done. That speed is with a graphics card. Without one it takes longer.</p>
+            <p>Each photo is checked for focus and exposure, and you can start culling before the last one is done. That speed is with a graphics card. Without one it takes longer, so make it a large coffee.</p>
           </div>
           <Features items={TIME} more={[["How do I cull a burst?", "/docs/cull/burst/"], ["How do I send my keepers to my editor?", "/docs/cull/export/"]]} />
         </section>
@@ -143,7 +143,7 @@ export default function Home() {
         <section className="space" id="space">
           <div className="wrap split">
             <h2>A day of bursts is <em>150&nbsp;GB</em>. Most of it is rejects.</h2>
-            <p>That is 3,000 raw files at 50 MB each. If you keep one frame in six, 125 GB of it is frames you will never open again.</p>
+            <p>That is 3,000 raw files at 50 MB each. If you keep one frame in six, 125 GB of it is frames you will never open again. In this economy, who can afford to store blurry ducks?</p>
           </div>
           <div className="wrap">
             <div className="weigh" role="img" aria-label="3,000 photos at 50 MB each: 25 GB to keep and 125 GB of rejects">
