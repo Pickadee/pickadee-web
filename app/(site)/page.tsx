@@ -102,7 +102,7 @@ export default function Home() {
         <section className="open" id="top">
           <div className="open__pitch">
             <h1>Pick the <em>best</em>.<br />Delete the rest.</h1>
-            <p>You come home with 3,000 wildlife photos. You import them, get a coffee, and Pickadee has already picked the best ones. You delete the rest and get your precious storage back.</p>
+            <p>You come home with 3,000 wildlife photos. You import them, get a coffee, and Pickadee has already picked the best ones. You delete the rest and get your storage back.</p>
             <div className="actions">
               {release.live ? (
                 <a className="button" href={release.url}><Down />Download for Windows</a>
@@ -121,7 +121,7 @@ export default function Home() {
         <section className="time" id="features">
           <div className="wrap split">
             <h2>3,000 photos, sorted in about <em>half an hour</em>.</h2>
-            <p>Each photo is checked for focus and exposure, and you can start culling before the last one is done. That speed is with a graphics card. Without one it takes longer.</p>
+            <p>Each photo is checked for focus and exposure, and you can start culling before the last one is done.</p>
           </div>
           <Features items={TIME} more={[["How do I cull a burst?", "/docs/cull/burst/"], ["How do I send my keepers to my editor?", "/docs/cull/export/"]]} />
         </section>
