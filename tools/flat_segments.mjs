@@ -2,7 +2,7 @@
 // folders (out/docs/__next.!x/docs/y.txt), but the browser asks for one flat name
 // (out/docs/__next.!x.docs.y.txt) and gets a 404 for each link it preloads. This copies every such
 // file to the name that is asked for.
-// shortcut: works around Next 16.2.6 on Windows; drop it once a build leaves no __next.* folder in out/.
+// shortcut: works around Next 16.5.3 on Windows; drop it once a build leaves no __next.* folder in out/.
 import { cpSync, readdirSync } from "node:fs";
 import path from "node:path";
 
