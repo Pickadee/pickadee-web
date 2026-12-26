@@ -1,0 +1,37 @@
+{
+  "name": "pickadee-web",
+  "version": "1.0.0",
+  "license": "AGPL-3.0-only",
+  "private": true,
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "docs": "node tools/docs/sync.mjs",
+    "prebuild": "node tools/docs/sync.mjs",
+    "build": "next build",
+    "postbuild": "node tools/flat_segments.mjs && pagefind --site out --output-path out/_pagefind",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "^16.2.6",
+    "nextra": "^4.6.1",
+    "nextra-theme-docs": "^4.6.1",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6"
+  },
+  "overrides": {
+    "zod": "4.1.12"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "@types/react": "^19.2.15",
+    "@types/react-dom": "^19.2.3",
+    "eslint": "^10.4.0",
+    "eslint-config-next": "^16.2.6",
+    "pagefind": "^1.6.0",
+    "sharp": "^0.34.5",
+    "typescript": "^6.0.3"
+  }
+}

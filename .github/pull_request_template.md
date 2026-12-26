@@ -1,0 +1,1 @@
+Pull requests from outside the project are not accepted for now, and are closed without review. Please open an issue instead: see [CONTRIBUTING.md](https://github.com/Pickadee/pickadee-web/blob/main/CONTRIBUTING.md).

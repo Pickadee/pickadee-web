@@ -1,0 +1,743 @@
+{
+  "cheetahs-1": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "8adffe59"
+  },
+  "cheetahs-2": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "7c47d450"
+  },
+  "cheetahs-3": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "3f38a6c4"
+  },
+  "cheetahs-4": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "226410ff"
+  },
+  "cheetahs-5": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "0c7cbb79"
+  },
+  "coots-1": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "f76a6a08"
+  },
+  "coots-2": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      320,
+      640,
+      1280,
+      1600
+    ],
+    "v": "5ad9b32e"
+  },
+  "coots-3": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "cc337853"
+  },
+  "coots-4": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "94ef7928"
+  },
+  "cranes-1": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      320,
+      640,
+      1280,
+      1600
+    ],
+    "v": "b2c85601"
+  },
+  "cranes-2": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "88844680"
+  },
+  "cranes-3": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "7c02db96"
+  },
+  "elephants-1": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      320,
+      640,
+      1280,
+      1600
+    ],
+    "v": "93dbc1c7"
+  },
+  "elephants-2": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "93274737"
+  },
+  "flamingos-1": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "df12fb4f"
+  },
+  "flamingos-2": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "2fde4860"
+  },
+  "flamingos-3": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "eea0b1d9"
+  },
+  "flamingos-4": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "ca17ee22"
+  },
+  "flamingos-5": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "64f1d134"
+  },
+  "flamingos-6": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      960,
+      1600,
+      2400
+    ],
+    "v": "e0b9c965"
+  },
+  "flamingos-7": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "248930d4"
+  },
+  "foxes-1": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "ed8efa6a"
+  },
+  "foxes-2": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "21533590"
+  },
+  "foxes-3": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "66b9f27e"
+  },
+  "foxes-4": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "70523682"
+  },
+  "kingfisher-1": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "eb6d29e6"
+  },
+  "kingfisher-2": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "5951dda7"
+  },
+  "kingfisher-3": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "9894d6c0"
+  },
+  "kingfisher-4": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "72dc729d"
+  },
+  "kingfisher-5": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "6c5f2236"
+  },
+  "kingfisher-6": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      960,
+      1600,
+      2400,
+      6192
+    ],
+    "v": "a0f2af5e"
+  },
+  "leopard-1": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "2778ef4e"
+  },
+  "leopard-2": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "33d38f9f"
+  },
+  "leopard-3": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      960,
+      1600,
+      2400
+    ],
+    "v": "c6c8fc47"
+  },
+  "leopard-4": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "9c9af313"
+  },
+  "leopard-5": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "4709acb7"
+  },
+  "leopard-6": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "0661fcba"
+  },
+  "leopard-7": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "717c9531"
+  },
+  "leopard-8": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "18980b21"
+  },
+  "lions-1": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "e2f48c90"
+  },
+  "lions-2": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "ea6b58f9"
+  },
+  "lions-3": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      320,
+      640,
+      1280,
+      1600
+    ],
+    "v": "3088bcf3"
+  },
+  "lions-4": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "3e62aa84"
+  },
+  "mallard-1": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "4458b63d"
+  },
+  "mallard-2": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280,
+      2000
+    ],
+    "v": "5bcce081"
+  },
+  "mallard-3": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "698dc09f"
+  },
+  "mallard-4": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "5e78b4bc"
+  },
+  "owl-1": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280,
+      2000
+    ],
+    "v": "501d8925"
+  },
+  "owl-2": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      320,
+      640,
+      1280,
+      1600
+    ],
+    "v": "9507337a"
+  },
+  "owl-3": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "de23f0e4"
+  },
+  "owl-4": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "91b552fb"
+  },
+  "owl-5": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "d11b4136"
+  },
+  "plains-1": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      960,
+      1600,
+      2400
+    ],
+    "v": "d7aa92aa"
+  },
+  "plains-2": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "27fef86e"
+  },
+  "plains-3": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "b283c534"
+  },
+  "plains-4": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "0deb305c"
+  },
+  "plains-5": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "40aac74e"
+  },
+  "plains-6": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "f8ca2111"
+  },
+  "robin-1": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "55e6cc75"
+  },
+  "robin-2": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "0754107a"
+  },
+  "robin-3": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      320,
+      640,
+      1280,
+      1600
+    ],
+    "v": "6a636276"
+  },
+  "robin-4": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "436a1c94"
+  },
+  "roller-1": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "b87f1eb7"
+  },
+  "roller-2": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "bc29d408"
+  },
+  "roller-3": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "4b8d9969"
+  },
+  "roller-4": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "f166639c"
+  },
+  "roller-5": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "1e6cc5e9"
+  },
+  "roller-6": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "c3b61442"
+  },
+  "roller-7": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "a9d1ad3f"
+  },
+  "roller-8": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      960,
+      1600,
+      2400
+    ],
+    "v": "9902d697"
+  },
+  "waders-1": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280,
+      2000
+    ],
+    "v": "ecde0b6e"
+  },
+  "waders-2": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "e1e47ed5"
+  },
+  "waders-3": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "47fc8713"
+  },
+  "waders-4": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      320,
+      640,
+      1280,
+      1600
+    ],
+    "v": "1935423e"
+  },
+  "waders-5": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "1138d575"
+  },
+  "waders-6": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "f43c4863"
+  },
+  "waders-7": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "113f380c"
+  },
+  "weavers-1": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      320,
+      640,
+      1280,
+      1600
+    ],
+    "v": "d3eb2c67"
+  },
+  "weavers-2": {
+    "width": 6192,
+    "height": 4128,
+    "widths": [
+      640,
+      1280
+    ],
+    "v": "edd2aa33"
+  }
+}

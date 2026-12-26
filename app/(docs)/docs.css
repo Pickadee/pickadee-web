@@ -1,0 +1,32 @@
+/* The help pages take Nextra's layout as it is. Only the site's typefaces, its logo and its
+   Download button are added here. */
+body { font-family: var(--text-face), system-ui, sans-serif; }
+h1, h2, h3, .docs-logo { font-family: var(--display), sans-serif; letter-spacing: -0.01em; }
+code, kbd, pre { font-family: var(--mono), ui-monospace, monospace; }
+
+.docs-logo { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.125rem; }
+.docs-logo__tile { display: block; width: 30px; height: 30px; border-radius: 8px; background: #dfc9a8; overflow: hidden; }
+.docs-logo__tile svg { display: block; width: 100%; height: 100%; }
+.docs-logo small { color: #b6ada2; font: 500 0.875rem var(--text-face), sans-serif; letter-spacing: 0; }
+
+/* Lines of about 68 characters: Nextra's column runs past 100. Tables, code and pictures keep its full width. */
+article main > :is(p, ul, ol, blockquote) { max-width: 60ch; }
+article main > p:has(img) { max-width: none; }
+
+/* A screenshot, in the same thin line as on the home page. A click enlarges it, except on a narrow
+   screen, where it already has the full width and Nextra's enlarged view would be smaller. */
+article main img { border: 1px solid #3d352e; border-radius: 12px; }
+@media (max-width: 767px) {
+  [data-rmiz-content] img { pointer-events: none; }
+  [data-rmiz-btn-zoom] { display: none; }
+}
+
+.docs-download { display: inline-flex; align-items: center; min-height: 36px; padding: 0 14px; border-radius: 8px; background: #dcae7c; color: #1f1815; font-weight: 600; font-size: 0.875rem; white-space: nowrap; }
+.docs-download:hover { background: #e7c097; }
+.docs-foot a { text-decoration: underline; text-underline-offset: 3px; }
+
+/* On a phone the header is wider than the screen and pushes the logo off its left edge: less space
+   around its parts, then the least needed ones go. */
+@media (max-width: 767px) { .nextra-navbar nav { gap: 10px; padding-inline: 16px; } }
+@media (max-width: 389px) { .docs-logo small { display: none; } }
+@media (max-width: 349px) { .nextra-navbar a[href^="https://github.com"] { display: none; } }

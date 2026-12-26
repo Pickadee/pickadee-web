@@ -1,0 +1,10 @@
+# Text is stored with LF line endings; each checkout uses its own setting (core.autocrlf).
+* text=auto
+
+# Never touch binary files
+*.jpg binary
+*.png binary
+*.webp binary
+*.mp4 binary
+*.woff binary
+*.woff2 binary

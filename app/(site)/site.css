@@ -1,0 +1,286 @@
+/* Pickadee's site. The colours are the app's own theme, Plumage (pickadee-desktop/ui/src/app.css). */
+
+:root {
+  --ground: #0e0c0b;
+  --panel: #171412;
+  --raise: #201c19;
+  --line: #3d352e;
+  --text: #f3eee6;
+  --muted: #b6ada2;
+  --accent: #dcae7c;
+  --tan: #dcc9ae;
+  --ink: #1f1815;
+  --keep: #74c26e;
+  --reject: #ee5a3c;
+  --bar: 64px;
+  --gap: 6px;
+  --side: clamp(20px, 5vw, 80px);
+  --out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: var(--bar); scrollbar-color: var(--line) var(--ground); -webkit-text-size-adjust: 100%; }
+body { background: var(--ground); color: var(--text); font: 400 1.0625rem/1.6 var(--text-face), system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+img { display: block; max-width: 100%; height: auto; }
+ul, ol { list-style: none; padding: 0; }
+a { color: inherit; text-underline-offset: 0.25em; text-decoration-thickness: 1px; }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+::selection { background: var(--accent); color: var(--ink); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+h1, h2, h3 { font-family: var(--display), sans-serif; font-weight: 600; text-wrap: balance; }
+h1 { font-size: clamp(2.75rem, 6.4vw, 6rem); line-height: 0.96; letter-spacing: -0.035em; }
+h2 { font-size: clamp(2.1rem, 4.6vw, 4.25rem); line-height: 1.02; letter-spacing: -0.03em; }
+h3 { font-size: 1.375rem; line-height: 1.25; letter-spacing: -0.01em; }
+/* One accent word in a heading */
+h1 em, h2 em { color: var(--accent); font-style: normal; }
+p, dd { text-wrap: pretty; }
+kbd { display: inline-block; min-width: 1.7em; padding: 0.1em 0.45em; border: 1px solid var(--line); border-radius: 4px; background: var(--raise); font: 500 0.82em/1.5 var(--mono), monospace; text-align: center; }
+
+.wrap { padding-inline: var(--side); max-width: 1600px; margin-inline: auto; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: fixed; z-index: 20; top: 10px; left: 10px; padding: 10px 16px; border-radius: 10px; background: var(--accent); color: var(--ink); transform: translateY(-200%); }
+.skip:focus { transform: none; }
+
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 50px; padding: 0 22px; border-radius: 10px; background: var(--accent); color: var(--ink); font-weight: 600; text-decoration: none; white-space: nowrap; transition: background-color 0.2s, transform 0.2s var(--out); }
+.button:hover { background: #ecc89e; }
+.button:active { transform: scale(0.98); }
+.button--small { min-height: 44px; padding: 0 16px; font-size: 0.9375rem; }
+.button--dark { background: var(--ink); color: var(--text); }
+.button--dark:hover { background: #3a2e28; }
+.link { display: inline-flex; align-items: center; min-height: 44px; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 22px; }
+
+/* Top bar */
+.bar { position: fixed; z-index: 10; inset: 0 0 auto; display: flex; align-items: center; gap: 24px; height: var(--bar); padding-inline: clamp(16px, 2.2vw, 32px); background: var(--ground); }
+.bar__home { display: flex; align-items: center; gap: 11px; min-height: 44px; font: 700 1.1875rem var(--display), sans-serif; text-decoration: none; }
+.tile { width: 34px; height: 34px; border-radius: 8px; background: var(--tan); overflow: hidden; }
+.tile svg { display: block; }
+.bar nav { display: flex; gap: 4px; margin-left: auto; }
+.bar nav a { display: flex; align-items: center; min-height: 44px; padding: 0 12px; color: var(--muted); font-size: 0.9375rem; text-decoration: none; transition: color 0.2s; }
+.bar nav a:hover { color: var(--text); }
+
+/* The opening: what it does in six words, centred over the Cull screen */
+/* Tight, so the first screen shows the photo down to the bird's eye. */
+.open { display: grid; justify-items: center; gap: clamp(26px, 4vh, 44px); padding: calc(var(--bar) + clamp(22px, 4vh, 52px)) var(--side) 0; }
+.open__pitch { display: grid; justify-items: center; gap: 18px; text-align: center; }
+.open h1 { font-size: clamp(2.25rem, 11.5vw, 5.5rem); }
+.open__pitch > p { max-width: 50rem; color: var(--muted); font-size: 1.1875rem; line-height: 1.5; }
+.open .actions, .open__notes { justify-content: center; }
+.open__notes { display: flex; flex-wrap: wrap; gap: 4px 18px; color: var(--muted); font-size: 0.9375rem; }
+.open__notes li { display: flex; align-items: center; gap: 6px; }
+.open__notes svg { color: var(--keep); }
+/* Room for a finger around the two that lead to the help, without making the row taller. */
+.open__notes a { padding-block: 12px; margin-block: -12px; }
+
+/* A heading with its text beside it, and the features under it */
+.split { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); align-items: end; gap: 20px 6vw; }
+.split p { color: var(--muted); }
+.gains { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 44px clamp(28px, 4vw, 72px); margin-top: clamp(44px, 7vh, 76px); }
+.gains dt { margin-bottom: 8px; font: 600 clamp(1.375rem, 1.9vw, 1.75rem)/1.15 var(--display), sans-serif; letter-spacing: -0.015em; }
+.gains dd { max-width: 27rem; color: var(--muted); }
+.gains kbd { color: var(--text); }
+/* The help pages that hold the rest of a section's features. */
+.more { display: flex; flex-wrap: wrap; gap: 0 32px; margin-top: 26px; color: var(--muted); }
+.more a { display: inline-flex; align-items: center; min-height: 44px; }
+.more a:hover { color: var(--text); }
+.time { padding-block: clamp(90px, 14vh, 160px); }
+
+/* A day's raw files, drawn to scale */
+.space { padding-top: clamp(100px, 16vh, 190px); }
+.weigh { display: flex; gap: var(--gap); margin-top: clamp(40px, 7vh, 72px); }
+.weigh p { flex: 125 1 0; min-width: 0; color: var(--muted); }
+.weigh .weigh__keep { flex-grow: 25; }
+.weigh span { display: block; height: clamp(44px, 8vh, 76px); margin-bottom: 12px; border-radius: 6px; background: var(--reject); }
+.weigh .weigh__keep span { background: var(--keep); }
+.weigh b { display: block; color: var(--text); font: 600 clamp(1.5rem, 2.6vw, 2.5rem)/1.15 var(--display), sans-serif; letter-spacing: -0.02em; white-space: nowrap; }
+
+/* Your turn */
+.trial { padding-block: clamp(90px, 14vh, 170px) clamp(80px, 12vh, 140px); }
+/* The heading, the photo and its buttons fit one window together. */
+.trial { --desk: min(100% - 2 * var(--side), 1180px, (100svh - 270px) * 1.5); }
+.trial__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 10px 32px; width: var(--desk); max-width: none; margin: 0 auto 24px; padding: 0; scroll-margin-top: 24px; }
+.trial__head h2 { font-size: clamp(2rem, 3.4vw, 3rem); }
+.trial__head p { color: var(--muted); }
+.trial__head kbd { color: var(--text); }
+.desk { width: var(--desk); margin-inline: auto; }
+.desk__stage { position: relative; aspect-ratio: 3 / 2; overflow: hidden; border-radius: 14px; background: var(--panel); }
+.desk__stage--done { aspect-ratio: 3 / 1.1; min-height: 270px; }
+.desk__photo { position: absolute; inset: 0; animation: arrive 0.35s var(--out); }
+.desk__photo img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.55s var(--out); }
+@keyframes arrive { from { opacity: 0.2; transform: translateX(2.5%); } }
+.desk__ahead { position: absolute; visibility: hidden; width: 100%; }
+.desk__result { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 18px; padding: 24px; text-align: center; }
+.desk__result h3 { font-size: clamp(1.75rem, 4vw, 3rem); letter-spacing: -0.025em; }
+.desk__result p { max-width: 30rem; color: var(--muted); }
+.desk__keys { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 14px; }
+.verdict, .quiet { display: inline-flex; align-items: center; gap: 9px; min-height: 50px; padding: 0 18px; border-radius: 10px; font-weight: 600; transition: background-color 0.2s, color 0.2s, border-color 0.2s; }
+.verdict { border: 1px solid var(--line); background: var(--panel); }
+.verdict svg { color: var(--mark); }
+.verdict--keep { --mark: var(--keep); }
+.verdict--reject { --mark: var(--reject); }
+.verdict:hover:enabled { border-color: var(--mark); background: var(--raise); }
+.quiet { padding: 0 12px; color: var(--muted); font-weight: 500; }
+.quiet:hover:enabled { color: var(--text); }
+.desk__keys .verdict--keep { margin-right: auto; }
+button:disabled { cursor: default; opacity: 0.45; }
+.desk__strip { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 8px; margin-top: 16px; }
+.desk__strip li { position: relative; color: var(--muted); font-size: 0.8125rem; line-height: 1.4; }
+.desk__strip img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 6px; opacity: 0.55; transition: opacity 0.3s; }
+.desk__strip [aria-current] img { opacity: 1; outline: 2px solid var(--accent); outline-offset: 2px; }
+.desk__strip [data-verdict="keep"] img { opacity: 1; }
+.desk__strip [data-verdict="reject"] img { opacity: 0.3; }
+/* At the result every frame is back at full strength, beside what Pickadee says of it. */
+.desk__stage--done ~ .desk__strip li img { opacity: 1; }
+.desk__mark { position: absolute; top: 5px; left: 5px; display: grid; place-items: center; border-radius: 5px; background: var(--ground); }
+.desk__mark svg { box-sizing: content-box; padding: 3px; }
+[data-verdict="keep"] .desk__mark { color: var(--keep); }
+[data-verdict="reject"] .desk__mark { color: #ff9079; }
+.desk__truth { display: block; margin-top: 7px; }
+.desk__truth b { display: block; font-weight: 600; }
+.desk__truth--keep b { color: var(--keep); }
+.desk__truth--reject b { color: #ff9079; }
+
+/* The eye */
+.eye { display: grid; grid-template-columns: minmax(0, 1fr) 72vw; align-items: end; gap: clamp(28px, 4vw, 64px); }
+.lens-photo { --lens: clamp(170px, 24vw, 360px); position: relative; overflow: hidden; cursor: none; touch-action: pan-y; }
+.lens-photo > img { width: 100%; }
+.lens-photo:focus-visible { outline-offset: -4px; }
+.lens { position: absolute; width: var(--lens); height: var(--lens); border: 3px solid var(--text); border-radius: 50%; background-color: #17181b; background-repeat: no-repeat; box-shadow: 0 18px 50px rgb(0 0 0 / 0.45); transform: translate(calc(-50% + var(--lens) * var(--beside, 0) * var(--dir, 1)), -50%); pointer-events: none; }
+/* Under a finger the lens sits beside the spot it shows, on the side with more room (--dir, from EyeLens),
+   so neither the finger nor the lens hides the animal. */
+@media (pointer: coarse) { .lens { --beside: 0.7; } }
+.lens span { position: absolute; left: 50%; bottom: 14px; padding: 2px 10px; border-radius: 99px; background: var(--ground); font-size: 0.8125rem; font-weight: 500; transform: translateX(-50%); }
+.eye__text { order: -1; padding: 0 0 8px var(--side); }
+.eye__text p { margin-top: 18px; color: var(--muted); }
+.eye__text a { color: var(--text); }
+
+/* Species */
+.species { padding-top: clamp(100px, 16vh, 190px); }
+.species .split { margin-bottom: clamp(36px, 6vh, 64px); }
+/* Whole photos, two to a row: all four are 3:2, so each row is one height. Never wider than their
+   largest files fill on a 2x screen (2400 px each, tools/build_photos.mjs). */
+.wall { display: flex; flex-wrap: wrap; gap: 34px var(--gap); max-width: 2400px; margin-inline: auto; overflow: hidden; }
+.wall li { width: calc((100% - var(--gap)) / 2); }
+.wall img { width: 100%; }
+.wall p { padding: 10px 14px 0; line-height: 1.4; }
+.wall b { font-weight: 600; }
+.wall i { color: var(--muted); }
+
+/* Screenshots of the app itself */
+.shot { width: 100%; border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 40px 90px -50px #000; }
+/* A whole window is too small to read on a phone: a tap opens it at full size. */
+.shot-link { display: block; width: 100%; }
+.life .shot { margin-top: clamp(36px, 6vh, 64px); }
+
+/* The app itself, in the page */
+/* "Try it" lands on the heading, so the window under it is whole. */
+.demo { --pad: clamp(90px, 14vh, 170px); padding-block: var(--pad) clamp(80px, 12vh, 140px); scroll-margin-top: calc(24px - var(--pad)); }
+.demo .trial { padding-block: 0; }
+.demo__desk { display: none; }
+.demo__head { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 40px; margin-bottom: 18px; }
+.demo__head h2 { font-size: clamp(2rem, 3.4vw, 3rem); }
+.demo__head p { flex: 1; min-width: 16rem; color: var(--muted); }
+/* The heading, the window and its keys fit one screen together. Clip, not only hidden: a hidden box
+   still scrolls when the app inside takes the keyboard, which cut off the app's top bar. A clipped box
+   grows to its content, and the app's frame is laid out larger than it is drawn, so no minimum height.
+   The 136px is the heading above and the keys below: on a 900px-tall screen the app is then at its own size. */
+.demo__window { --k: 1; width: min(100% - 2 * var(--side), 1440px, max(960px, (100svh - var(--bar) - 136px) * 1.6)); aspect-ratio: 16 / 10; min-height: 0; margin-inline: auto; overflow: hidden; overflow: clip; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); box-shadow: 0 40px 90px -50px #000; }
+.demo__window > button { display: block; width: 100%; height: 100%; }
+.demo__window .shot { height: 100%; border: 0; border-radius: 0; box-shadow: none; }
+.demo__window iframe { display: block; width: calc(100% / var(--k)); height: calc(100% / var(--k)); border: 0; transform: scale(var(--k)); transform-origin: 0 0; }
+.demo__keys { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 26px; margin-top: 14px; padding-inline: var(--side); color: var(--muted); font-size: 0.9375rem; }
+.demo__keys kbd { margin-right: 6px; color: var(--text); }
+@media (min-width: 1000px) {
+  .demo__desk { display: block; }
+  .demo .trial { display: none; }
+}
+
+/* The card */
+.card { padding-block: clamp(110px, 18vh, 210px) clamp(100px, 16vh, 190px); }
+/* Three steps side by side. The first two stand over the panel the app shows at that moment; the third,
+   where the card is cleared, over what makes that safe. */
+.steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px clamp(20px, 3vw, 48px); margin-top: clamp(40px, 7vh, 80px); counter-reset: step; }
+.steps li { display: grid; grid-template-columns: 3rem minmax(0, 1fr); grid-template-rows: auto 1fr auto; counter-increment: step; }
+.steps li:last-child { grid-template-rows: auto auto 1fr; }
+.steps li::before { content: counter(step); grid-row: span 2; color: var(--accent); font: 600 2.75rem/0.95 var(--display), sans-serif; }
+.steps h3 { font-size: clamp(1.375rem, 1.9vw, 1.75rem); line-height: 1.15; }
+.steps p { max-width: 24rem; margin-top: 8px; color: var(--muted); }
+.steps .shot { grid-column: 1 / -1; margin-top: 26px; }
+.steps__safe { grid-column: 1 / -1; margin-top: 26px; padding-top: 26px; border-top: 1px solid var(--line); }
+.steps__safe .gains { grid-template-columns: minmax(0, 1fr); gap: 22px; margin-top: 0; }
+.steps__safe dt { font-size: 1.125rem; }
+.steps__safe p { margin-top: 26px; }
+.steps__safe a { color: var(--text); }
+
+/* The life list */
+.life { padding-block: clamp(100px, 16vh, 190px) clamp(90px, 14vh, 160px); }
+
+/* Download */
+.download { overflow: hidden; background: var(--tan); color: var(--ink); }
+.download__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 0.85fr); gap: 5vw; align-items: end; }
+.download__grid > div { padding-block: clamp(80px, 13vh, 150px); }
+.download h2 + p { max-width: 30rem; margin: 18px 0 26px; font-size: 1.1875rem; }
+.download__note { max-width: 30rem; margin-top: 16px; font-size: 0.9375rem; }
+.download :focus-visible { outline-color: var(--ink); }
+.download__bird { overflow: visible; align-self: end; width: 100%; max-width: 640px; }
+
+.foot { padding-block: 34px; color: var(--muted); font-size: 0.9375rem; }
+.foot .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px 40px; }
+.foot a { display: inline-flex; align-items: center; min-height: 44px; }
+.foot span, .foot a + a { margin-left: 22px; }
+
+@media (max-width: 1000px) {
+  .gains { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .eye { grid-template-columns: minmax(0, 1fr); }
+  .eye { scroll-margin-top: 24px; }
+  .eye__text { max-width: 40rem; padding-right: var(--side); }
+}
+
+@media (max-width: 760px) {
+  body { font-size: 1rem; }
+  /* A phone's bar has room for one of the links: the help. The page's own sections are a scroll away. */
+  .bar { gap: 8px; }
+  .bar nav a { padding: 0 8px; }
+  .bar nav a:not([href="/docs/"]) { display: none; }
+  .trial { --desk: 100%; }
+  .trial__head { padding-inline: var(--side); }
+  .split, .steps, .download__grid { grid-template-columns: minmax(0, 1fr); }
+  .steps .shot { max-width: 420px; }
+
+  .desk__stage { border-radius: 0; }
+  /* As tall as its text: the desktop ratio with its min-height would make it wider than the phone. */
+  .desk__stage--done { aspect-ratio: auto; min-height: 0; }
+  .desk__result { position: static; gap: 10px; }
+  .desk__result p { font-size: 0.9375rem; }
+  .desk__keys, .desk__strip { margin-inline: var(--side); }
+  .verdict { flex: 1; justify-content: center; }
+  .desk__keys .verdict--keep { margin-right: 0; }
+  .verdict kbd, .trial__head p { display: none; }
+  .lens-photo { --lens: 128px; }
+  .lens span { bottom: 8px; }
+  .desk__strip { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+  .gains { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .weigh .weigh__keep { white-space: nowrap; }
+  .weigh .weigh__reject { text-align: right; }
+  .wall { gap: 26px var(--gap); }
+  .wall li { width: 100%; }
+  .wall li:nth-child(2), .wall li:nth-child(3) { width: calc((100% - var(--gap)) / 2); order: 1; }
+  .wall i { display: block; }
+  .download__grid { gap: 0; }
+  .download__grid > div { padding-bottom: 30px; }
+}
+
+/* Narrower than any current phone: the bar holds the name and the button only. */
+@media (max-width: 350px) {
+  .bar nav { display: none; }
+  .bar .button { margin-left: auto; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+

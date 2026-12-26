@@ -1,0 +1,22 @@
+name: A mistake on the site
+description: A wrong or unclear help page, a broken link, or a page that doesn't display well
+labels: [bug]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Address of the page
+      placeholder: https://pickadee.org/docs/cull/burst/
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong, and what did you expect?
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser, and computer or phone
+      description: Only if the page doesn't display well.

@@ -1,0 +1,41 @@
+# Build output and dependencies
+node_modules/
+/.next/
+/out/
+*.tsbuildinfo
+__pycache__/
+
+# Settings and keys of one computer
+.env*.local
+*.pem
+.vercel
+
+# Each person's own editor and agent settings
+/.claude/
+/.idea/
+/.impeccable/
+
+# The maintainer's own notes and pictures for GitHub, kept on their computer
+/PRODUCT.md
+/github/
+
+# Full-size exports of the photos, and the sheet the maintainer approves them on (tools/build_photos.mjs):
+# public/photos has the web sizes
+/photo-exports/
+/photos-to-approve.jpg
+/screenshots/
+
+# The computer, cameras and places that the app's mock data names (tools/app-demo/README.md)
+/tools/app-demo/private.mjs
+
+# The tools' own caches and Python packages
+/tools/.venv/
+/tools/app-demo/.vite/
+
+# Copies made before a round of changes
+/.backup-*/
+
+# Worktrees of this repository, one folder per branch being worked on
+/worktrees/
+
+.DS_Store

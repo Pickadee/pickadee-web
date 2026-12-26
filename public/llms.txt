@@ -1,0 +1,48 @@
+# Pickadee
+
+> Pickadee is a free, open-source Windows app that culls wildlife photos on your own computer. It finds the sharpest frame of each burst, suggests which photos to reject, names the species and shows how much disk space the rejects take. Each page below answers one question about it, in plain Markdown.
+
+## Getting started
+
+- [How do I install Pickadee?](https://pickadee.org/docs/start/install.md): Run the setup file on 64-bit Windows, allow it past the unsigned-app warning, then follow the short first-run setup.
+- [How do I import my first card?](https://pickadee.org/docs/start/first-import.md): Put the card in a reader, press Import, name the event and start the copy. Pickadee checks each file it copies.
+- [Which photo and video files does Pickadee open?](https://pickadee.org/docs/start/files.md): Pickadee opens raw files from Sony, Nikon, Canon, Fujifilm, Olympus, OM System, Panasonic, Pentax and Samsung cameras, DNG, JPG and HEIF photos, and MP4 and MOV videos.
+- [Where does Pickadee keep my photos?](https://pickadee.org/docs/start/library.md): In the library folder you choose, with one folder per event and your camera's own file names.
+
+## Culling
+
+- [How do I cull a burst?](https://pickadee.org/docs/cull/burst.md): Check the suggested piles, press Enter to accept the whole burst, or press Shift+K to keep only the frame on screen.
+- [Which keys does Pickadee use?](https://pickadee.org/docs/cull/keys.md): K keeps, X rejects, Space accepts a suggestion and Enter accepts a burst. Press ? on a photo to see the full list.
+- [Why was my photo rejected?](https://pickadee.org/docs/cull/reasons.md): Each rejected photo can carry reasons such as Soft eye or Missed focus. Here is what every label means.
+- [How does Pickadee judge sharpness?](https://pickadee.org/docs/cull/sharpness.md): It measures how sharp a bird's eye is and compares that with the sharpest eye in the same burst.
+- [What do the stars mean?](https://pickadee.org/docs/cull/stars.md): Stars rate your keepers from 1 to 5. You set them yourself or accept the ones Pickadee suggests.
+- [How do I keep a photo that Pickadee rejected?](https://pickadee.org/docs/cull/override.md): Open the photo and press K. You can also clear a decision, undo it, or bring a photo back from the rejects folder.
+- [How do I cull video clips?](https://pickadee.org/docs/cull/videos.md): Open the Videos view of an event, play each clip, then press K to keep it or X to reject it.
+- [How do I send my keepers to my editor?](https://pickadee.org/docs/cull/export.md): Show your kept photos in the grid, click Export to and pick your editor from the list.
+
+## Cards and events
+
+- [Is it safe to let Pickadee clear my card?](https://pickadee.org/docs/card/safety.md): Pickadee removes a file from the card only after reading it and its library copy in full and finding them identical.
+- [Can I import without clearing the card?](https://pickadee.org/docs/card/keep-card.md): Yes. Turn off Clear the card after import in Settings, under Library, before you import.
+- [What happens if the card does not fit on the disk?](https://pickadee.org/docs/card/room.md): Pickadee offers to import what fits, taking your highest-starred photos first, and leaves the whole card uncleared.
+- [What is an event, and how do I name or join one?](https://pickadee.org/docs/card/events.md): An event is one shoot with its own folder. Name it or join days in the import panel, and rename it later from the top bar.
+
+## Disk space
+
+- [How do I get disk space back?](https://pickadee.org/docs/space/free-space.md): Move your rejects into the _Rejects folder, then delete them yourself in Windows. Pickadee does not delete library photos.
+- [Where do rejected photos go, and how do I get one back?](https://pickadee.org/docs/space/rejects-folder.md): They stay where they are until you move them to a _Rejects folder inside the event. Select one and press Keep to bring it back.
+- [What does the disk gauge in the top bar show?](https://pickadee.org/docs/space/gauge.md): How full your library's disk is, in green, yellow or red, and whether the library folder is reachable.
+
+## Species and life list
+
+- [How does Pickadee name the animal in a photo?](https://pickadee.org/docs/names/species.md): Pickadee compares the animal with a list of species on your computer and writes the name when it is sure enough.
+- [How do I find a photo?](https://pickadee.org/docs/names/search.md): Press Ctrl+K and type an event, an animal, a file name, a camera or a description of the scene.
+- [What is the life list?](https://pickadee.org/docs/names/life-list.md): The life list is your record of every species you have photographed, in the world and in each country.
+- [What are packs?](https://pickadee.org/docs/names/packs.md): Packs are sets of animal cards in your life list, completed by photographing every regular species in them.
+- [What does the threatened mark mean?](https://pickadee.org/docs/names/threatened.md): It marks a species the IUCN Red List rates Vulnerable, Endangered or Critically Endangered.
+
+## More
+
+- [Does Pickadee send my photos anywhere?](https://pickadee.org/docs/more/privacy.md): No. Pickadee goes online only to update itself and to fetch facts about a species.
+- [How does Pickadee update itself?](https://pickadee.org/docs/more/updates.md): Pickadee downloads new versions in the background and installs them when you click Restart to update.
+- [How do I connect an AI agent to Pickadee?](https://pickadee.org/docs/more/agents.md): Point an MCP client at pickadee.exe with the --mcp option and a copy of your catalog. Access is read-only.
