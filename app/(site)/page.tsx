@@ -121,7 +121,7 @@ export default function Home() {
         <section className="time" id="features">
           <div className="wrap split">
             <h2>3,000 photos, sorted in about <em>half an hour</em>.</h2>
-            <p>Each photo is checked for focus and exposure, and you can start culling before the last one is done. That speed is with a graphics card. Without one it takes longer, so make it a large coffee.</p>
+            <p>Each photo is checked for focus and exposure, and you can start culling before the last one is done. That speed is with a graphics card. Without one it takes longer.</p>
           </div>
           <Features items={TIME} more={[["How do I cull a burst?", "/docs/cull/burst/"], ["How do I send my keepers to my editor?", "/docs/cull/export/"]]} />
         </section>
