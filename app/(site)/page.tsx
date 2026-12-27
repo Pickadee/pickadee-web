@@ -235,7 +235,7 @@ export default function Home() {
                   <p className="download__note">On that page, choose <b>Watch</b>, <b>Custom</b>, then <b>Releases</b>, and GitHub emails you when it is out. Without an account, follow the <a href={`${site.releases}.atom`}>release feed</a>.</p>
                 </>
               )}
-              <p className="download__note">It opens Sony ARW, Nikon NEF and DNG raw files, JPG and HEIF photos. <a href="/docs/start/files/">Which files does Pickadee open?</a></p>
+              <p className="download__note">It opens raw files from Sony, Canon, Nikon, Fujifilm and more, plus JPG and HEIF photos. <a href="/docs/start/files/">Which files does Pickadee open?</a></p>
             </div>
             <img className="download__bird" src="/logo.svg" width={1024} height={1024} alt="" loading="lazy" />
           </div>
