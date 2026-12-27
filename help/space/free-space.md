@@ -17,7 +17,7 @@ A reject is a photo you marked as not worth keeping.
 
 ![The grid with Rejected chosen in the left column. At the bottom are the size of the rejects, 262 MB, and the button Move 7 to _Rejects.](/shots/help-rejects.webp)
 
-For videos, open the **Videos** view (`V`) and press **Move N to _Rejects** there. This moves the videos that Pickadee imported.
+For videos, open the **Videos** view (`V`), choose **Rejected** and press **Move N to _Rejects** there. This moves the videos that Pickadee imported.
 
 ## Delete them
 

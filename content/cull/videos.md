@@ -10,10 +10,12 @@ Open the **Videos** view of an event, watch each clip, then press `K` to keep it
 ## Decide
 
 1. Click **Videos**, or press `V` in the grid.
-2. A selected clip starts playing.
+2. Pick a clip in the left column, under the filters. It starts playing.
 3. Press `K` or `X`. The next undecided clip is selected.
 
-Press `1` to `5` to keep a clip with stars, or `0` to remove them. Rejecting a clip keeps its stars. **Clear** makes it undecided again. `Ctrl` + `Z` undoes a clip decision.
+Press `1` to `5` to keep a clip with stars, or `0` to remove them. Rejecting a clip keeps its stars. The button beside the stars makes it undecided again. `Ctrl` + `Z` undoes a clip decision.
+
+The clip's facts, its stars, **Keep** and **Reject** are in the details panel at the right, as for a photo. If it is folded, click the arrows at the right edge to open it. There you also choose between the **Proxy** (a lighter copy for playback) and the **Original**.
 
 ## Playback keys
 
@@ -33,6 +35,6 @@ Press `1` to `5` to keep a clip with stars, or `0` to remove them. Rejecting a c
 
 ## Move the rejects
 
-Click the move button under the clips. It names the number of clips, for example **Move 3 to _Rejects**. Each clip moves with its sidecar (its small details file) and its proxy (a lighter copy for playback), if it has them. Clips found in folders you made yourself are only marked, and stay where they are.
+Choose **Rejected** in the left column, then click the button at the bottom right. It names the number of clips, for example **Move 3 to _Rejects**. Each clip moves with its sidecar (its small details file) and its proxy, if it has them. Clips found in folders you made yourself are only marked, and stay where they are.
 
 To bring back a moved clip, select it and press `K`, or click **Restore**.

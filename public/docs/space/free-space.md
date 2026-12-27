@@ -10,7 +10,7 @@ A reject is a photo you marked as not worth keeping.
 2. Choose **Rejected** in the left column. The size of the rejects shows at the bottom.
 3. With no photos selected, press **Move N to _Rejects**, where N is the number of photos.
 
-For videos, open the **Videos** view (`V`) and press **Move N to _Rejects** there. This moves the videos that Pickadee imported.
+For videos, open the **Videos** view (`V`), choose **Rejected** and press **Move N to _Rejects** there. This moves the videos that Pickadee imported.
 
 ## Delete them
 

@@ -26,7 +26,7 @@ If the photo had been moved, its files go back to the folder that holds `_Reject
 
 ## Bring a video back
 
-Open the **Videos** view (`V`), select the clip and press **Restore** (`K`).
+Open the **Videos** view (`V`), select the clip and press `K`, or click **Restore** in the details panel.
 
 ## Good to know
 
