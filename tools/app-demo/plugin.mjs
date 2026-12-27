@@ -104,8 +104,6 @@ const edits = (demo) => ({
       'photos.length ? [{ event: 1, title: "Mangrove egrets", day: "2026-05-23", photos }] : [];',
       "[egrets, ...others].map((e) => ({ event: e.id, title: e.name, day: e.firstDay, photos: photos.filter((t) => demo.eventOf(t.id) === e.id) })).filter((g) => g.photos.length > 0);",
     ],
-    // Export lists photo programs only: the viewers that come with Windows are no place to send keepers.
-    ['  ["app:photos", "Photos", false],\n  ["app:photos legacy", "Photos Legacy", false],\n', ""],
     // No keeper has been to DxO or Lightroom before the visitor sends it there.
     ["const inLr = kept.filter((p) => p.id === 1).map((p) => p.id);", "const inLr: number[] = [];"],
     ["inLightroom: 230 }", "inLightroom: inLr.length }"],

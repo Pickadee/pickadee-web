@@ -13,7 +13,8 @@ To send only some photos, select them first. From a single photo, click **Export
 
 ## Good to know
 
-- The list shows programs on your computer that say they open your type of file, plus any you chose yourself.
+- The list shows the programs on your computer that say they open your type of file. The viewers that come with Windows (Photos, Photos Legacy) and Paint are left out.
+- A program you picked with **Choose a program…** stays in the list.
 - The programs you use most appear as quick buttons.
 - Exporting marks the photos sent as kept.
 - If one launch cannot take every file, Pickadee tells you how many are left. Export those next.
