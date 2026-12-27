@@ -28,7 +28,7 @@ export const Down = ({ size = 18 }: IconProps) => (
   <svg {...line(size)}><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14" /></svg>
 );
 
-/** The logo's close-up on its tile, for small sizes. The whole logo is public/logo.svg. */
+/** The logo on its tile, without its corners, for small sizes. The whole logo is public/logo.svg. */
 export const Mark = ({ size }: { size: number }) => (
   <img src="/icon.svg" width={size} height={size} alt="" />
 );
