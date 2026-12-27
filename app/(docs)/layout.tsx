@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Footer, Layout, Navbar } from "nextra-theme-docs";
 import { Head } from "nextra/components";
 import { getPageMap } from "nextra/page-map";
-import { Bulbul } from "@/components/Icons";
+import { Mark } from "@/components/Icons";
 import { release, site } from "@/lib/site";
 import { faces } from "../fonts";
 import "nextra-theme-docs/style.css";
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = { themeColor: "#0e0c0b", colorScheme: "dark" };
 
 const navbar = (
-  <Navbar logo={<span className="docs-logo"><span className="docs-logo__tile"><Bulbul /></span>Pickadee<small>help</small></span>} logoLink="/" projectLink={site.github}>
+  <Navbar logo={<span className="docs-logo"><Mark size={30} />Pickadee<small>help</small></span>} logoLink="/" projectLink={site.github}>
     <a className="docs-download" href="/#download">{release.live ? "Download" : "Coming soon"}</a>
   </Navbar>
 );

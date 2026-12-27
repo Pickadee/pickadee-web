@@ -1,6 +1,6 @@
 import { AppDemo } from "@/components/AppDemo";
 import { EyeLens } from "@/components/EyeLens";
-import { Bulbul, Check, Down } from "@/components/Icons";
+import { Check, Down, Mark } from "@/components/Icons";
 import { Photo, type PhotoName } from "@/components/Photo";
 import { Shot } from "@/components/Shot";
 import { Trial } from "@/components/Trial";
@@ -96,7 +96,7 @@ export default function Home() {
   return (
     <>
       <header className="bar">
-        <a className="bar__home" href="#top"><span className="tile"><Bulbul /></span>Pickadee</a>
+        <a className="bar__home" href="#top"><Mark size={34} />Pickadee</a>
         <nav aria-label="Main">
           <a href="#features">Features</a>
           <a href="#try">Try it</a>
@@ -237,7 +237,7 @@ export default function Home() {
               )}
               <p className="download__note">It opens Sony ARW, Nikon NEF and DNG raw files, JPG and HEIF photos. <a href="/docs/start/files/">Which files does Pickadee open?</a></p>
             </div>
-            <Bulbul className="download__bird" />
+            <img className="download__bird" src="/logo.svg" width={1024} height={1024} alt="" loading="lazy" />
           </div>
         </section>
       </main>

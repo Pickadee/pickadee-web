@@ -55,8 +55,6 @@ kbd { display: inline-block; min-width: 1.7em; padding: 0.1em 0.45em; border: 1p
 /* Top bar */
 .bar { position: fixed; z-index: 10; inset: 0 0 auto; display: flex; align-items: center; gap: 24px; height: var(--bar); padding-inline: clamp(16px, 2.2vw, 32px); background: var(--ground); }
 .bar__home { display: flex; align-items: center; gap: 11px; min-height: 44px; font: 700 1.1875rem var(--display), sans-serif; text-decoration: none; }
-.tile { width: 34px; height: 34px; border-radius: 8px; background: var(--tan); overflow: hidden; }
-.tile svg { display: block; }
 .bar nav { display: flex; gap: 4px; margin-left: auto; }
 .bar nav a { display: flex; align-items: center; min-height: 44px; padding: 0 12px; color: var(--muted); font-size: 0.9375rem; text-decoration: none; transition: color 0.2s; }
 .bar nav a:hover { color: var(--text); }
@@ -224,7 +222,7 @@ button:disabled { cursor: default; opacity: 0.45; }
 .download h2 + p { max-width: 30rem; margin: 18px 0 26px; font-size: 1.1875rem; }
 .download__note { max-width: 30rem; margin-top: 16px; font-size: 0.9375rem; }
 .download :focus-visible { outline-color: var(--ink); }
-.download__bird { overflow: visible; align-self: end; width: 100%; max-width: 640px; }
+.download__bird { align-self: center; width: 100%; height: auto; max-width: 560px; }
 
 .foot { padding-block: 34px; color: var(--muted); font-size: 0.9375rem; }
 .foot .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px 40px; }
@@ -271,6 +269,7 @@ button:disabled { cursor: default; opacity: 0.45; }
   .wall i { display: block; }
   .download__grid { gap: 0; }
   .download__grid > div { padding-bottom: 30px; }
+  .download__bird { justify-self: center; margin-bottom: 48px; }
 }
 
 /* Narrower than any current phone: the bar holds the name and the button only. */
