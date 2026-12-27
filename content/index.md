@@ -12,6 +12,7 @@ Answers to the questions photographers ask about Pickadee. Each page answers one
 - [How do I install Pickadee?](/docs/start/install)
 - [How do I import my first card?](/docs/start/first-import)
 - [Which photo and video files does Pickadee open?](/docs/start/files)
+- [Which cameras does Pickadee read?](/docs/start/cameras)
 - [Where does Pickadee keep my photos?](/docs/start/library)
 
 ## Culling

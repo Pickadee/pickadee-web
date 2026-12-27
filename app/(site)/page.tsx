@@ -110,7 +110,7 @@ export default function Home() {
       <main id="main">
         <section className="open" id="top">
           <div className="open__pitch">
-            <h1>Pick the <em>best</em>.<br />Delete the rest.</h1>
+            <h1>Culling sucks.<br />Skip the <em>first&nbsp;pass</em>.</h1>
             <p>You come home with 3,000 wildlife photos. You import them, get a coffee, and Pickadee has already picked the best ones. You delete the rest and get your storage back.</p>
             <div className="actions">
               {release.live ? (

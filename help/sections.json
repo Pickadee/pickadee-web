@@ -3,7 +3,7 @@
   "intro": "Answers to the questions photographers ask about Pickadee. Each page answers one question.",
   "summary": "Pickadee is a free, open-source Windows app that culls wildlife photos on your own computer. It finds the sharpest frame of each burst, suggests which photos to reject, names the species and shows how much disk space the rejects take. Each page below answers one question about it, in plain Markdown.",
   "sections": [
-    { "dir": "start", "title": "Getting started", "pages": [["install", "Install"], ["first-import", "Your first import"], ["files", "File types"], ["library", "Your library"]] },
+    { "dir": "start", "title": "Getting started", "pages": [["install", "Install"], ["first-import", "Your first import"], ["files", "File types"], ["cameras", "Cameras"], ["library", "Your library"]] },
     { "dir": "cull", "title": "Culling", "pages": [["burst", "Cull a burst"], ["keys", "Keys"], ["reasons", "Reject reasons"], ["sharpness", "Sharpness"], ["stars", "Stars"], ["override", "Change a verdict"], ["videos", "Video clips"], ["export", "Send to your editor"]] },
     { "dir": "card", "title": "Cards and events", "pages": [["safety", "Clearing a card"], ["keep-card", "Keep the card as it is"], ["room", "When the card does not fit"], ["events", "Events"]] },
     { "dir": "space", "title": "Disk space", "pages": [["free-space", "Get space back"], ["rejects-folder", "The rejects folder"], ["gauge", "The disk gauge"]] },

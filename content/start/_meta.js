@@ -8,5 +8,6 @@ export default {
   "install": "Install",
   "first-import": "Your first import",
   "files": "File types",
+  "cameras": "Cameras",
   "library": "Your library"
 };

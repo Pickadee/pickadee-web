@@ -6,7 +6,8 @@
 
 - [How do I install Pickadee?](https://pickadee.org/docs/start/install.md): Run the setup file on 64-bit Windows, allow it past the unsigned-app warning, then follow the short first-run setup.
 - [How do I import my first card?](https://pickadee.org/docs/start/first-import.md): Put the card in a reader, press Import, name the event and start the copy. Pickadee checks each file it copies.
-- [Which photo and video files does Pickadee open?](https://pickadee.org/docs/start/files.md): Pickadee opens raw files from Sony, Nikon, Canon, Fujifilm, Olympus, OM System, Panasonic, Pentax and Samsung cameras, DNG, JPG and HEIF photos, and MP4 and MOV videos.
+- [Which photo and video files does Pickadee open?](https://pickadee.org/docs/start/files.md): Pickadee opens raw files from Sony, Nikon, Canon, Fujifilm, Olympus, OM System, Panasonic, Leica, Pentax and Samsung cameras, DNG, JPG and HEIF photos, and MP4 and MOV videos.
+- [Which cameras does Pickadee read?](https://pickadee.org/docs/start/cameras.md): The cameras whose raw files Pickadee has been checked with, by maker, and those whose photos are shown and judged on the camera's own JPEG for now.
 - [Where does Pickadee keep my photos?](https://pickadee.org/docs/start/library.md): In the library folder you choose, with one folder per event and your camera's own file names.
 
 ## Culling
