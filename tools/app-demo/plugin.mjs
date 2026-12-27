@@ -24,6 +24,8 @@ const edits = (demo) => ({
     ["const s = assessmentList.find((a) => a.photo === id)?.assessment?.suggestion;", "const s = assessmentList.filter((a) => a.photo === id).map(withLines)[0]?.assessment?.suggestion;"],
     ["const s = assessmentList.find((a) => a.photo === before.id)?.assessment?.suggestion;", "const s = assessmentList.filter((a) => a.photo === before.id).map(withLines)[0]?.assessment?.suggestion;"],
     ["const pile = assessmentList.find((a) => a.photo === before.id)?.assessment?.pile;", "const pile = assessmentList.filter((a) => a.photo === before.id).map(withLines)[0]?.assessment?.pile;"],
+    // A suggestion has no stars (demo.ts): accepting it keeps the photo and gives it none.
+    ["{ kind: \"stars\", stars: Math.max(s.stars, 1) }", "(s.stars ? { kind: \"stars\", stars: s.stars } : { kind: \"verdict\", verdict: \"keep\" })", ALL],
     // The import's analysis keeps the measured pace of about 100 photos a minute (the fast card
     // scenario of the site's screenshot has run 2.4 minutes).
     ['scenario === "cards-fresh" ? [412, 1184] : [0, 0];', 'scenario === "cards-fresh" ? [240, 1184] : [0, 0];'],

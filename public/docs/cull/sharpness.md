@@ -25,6 +25,6 @@ If the eye is in the wrong place, or Pickadee found none, press `E` and click on
 
 ## Set your own limits
 
-In **Settings**, under **General**, **Keep cut-off** suggests rejecting frames below a sharpness you choose. A new install starts at 60%, and 0 switches it off. **Stars by sharpness** sets the percentage needed for each star rating.
+In **Settings**, under **General**, **Keep cut-off** suggests rejecting frames below a sharpness you choose. A new install starts at 60%, and 0 switches it off. **Stars by sharpness** is off to start with. Turn it on to have stars suggested, and set the percentage needed for each rating.
 
 Related: [What do the stars mean?](/docs/cull/stars)

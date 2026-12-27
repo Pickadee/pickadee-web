@@ -48,6 +48,9 @@ The demo starts with a Keep cut-off of 60% (`KEEP_FROM` in `from_catalog.py`), a
 does. The script asks the app a second time with that cut-off and prints any photo where the demo would show
 something else.
 
+The demo suggests no stars: `demo.ts` leaves out the ones the app gave. A visitor who turns on Stars by
+sharpness in Settings sees them.
+
 ```
 python tools/app-demo/from_catalog.py photo-exports
 node tools/build_photos.mjs photo-exports

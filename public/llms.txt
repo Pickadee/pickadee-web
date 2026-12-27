@@ -15,7 +15,7 @@
 - [Which keys does Pickadee use?](https://pickadee.org/docs/cull/keys.md): K keeps, X rejects, Space accepts a suggestion and Enter accepts a burst. Press ? on a photo to see the full list.
 - [Why was my photo rejected?](https://pickadee.org/docs/cull/reasons.md): Each rejected photo can carry reasons such as Soft eye or Missed focus. Here is what every label means.
 - [How does Pickadee judge sharpness?](https://pickadee.org/docs/cull/sharpness.md): It measures how sharp a bird's eye is and compares that with the sharpest eye in the same burst.
-- [What do the stars mean?](https://pickadee.org/docs/cull/stars.md): Stars rate your keepers from 1 to 5. You set them yourself or accept the ones Pickadee suggests.
+- [What do the stars mean?](https://pickadee.org/docs/cull/stars.md): Stars rate your keepers from 1 to 5. You give them yourself, unless you turn on Stars by sharpness.
 - [How do I keep a photo that Pickadee rejected?](https://pickadee.org/docs/cull/override.md): Open the photo and press K. You can also clear a decision, undo it, or bring a photo back from the rejects folder.
 - [How do I cull video clips?](https://pickadee.org/docs/cull/videos.md): Open the Videos view of an event, play each clip, then press K to keep it or X to reject it.
 - [How do I send my keepers to my editor?](https://pickadee.org/docs/cull/export.md): Show your kept photos in the grid, click Export to and pick your editor from the list.

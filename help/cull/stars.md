@@ -1,23 +1,25 @@
 ---
 title: What do the stars mean?
-description: Stars rate your keepers from 1 to 5. You set them yourself or accept the ones Pickadee suggests.
+description: Stars rate your keepers from 1 to 5. You give them yourself, unless you turn on Stars by sharpness.
 ---
 
 # What do the stars mean?
 
-Stars rate the photos you keep, from 1 to 5. You can set them yourself, or accept the ones Pickadee suggests. Dimmer stars are suggestions that you have not accepted yet.
+Stars rate the photos you keep, from 1 to 5. You give them yourself: Pickadee suggests which photos to keep, not how many stars they deserve.
 
-## Suggested stars
+## Stars by sharpness
 
-A burst is a run of frames shot one after another. With the settings Pickadee starts with, its pick of a burst usually gets 4 stars and the other frames worth keeping get 3. A photo on its own gets 3.
+Pickadee can suggest stars too, if you ask it to. Turn on **Stars by sharpness** in **Settings**, under **General**. It is off to start with.
 
-If you turn on **Stars by sharpness** in **Settings**, the stars of a frame in a burst follow how sharp its eye is compared with the burst's sharpest. When no eye is measured, the whole animal is used.
+The suggested stars of a frame then follow how sharp its eye is compared with the sharpest of its burst, a run of frames shot one after another. When no eye is measured, the whole animal is used. A photo on its own has nothing to be compared with, so it gets no suggested stars.
+
+Dimmer stars are suggestions that you have not accepted yet.
 
 ## What changes the stars
 
 - `1` to `5`, or a click on a star, keeps the photo with that rating.
 - `0`, or a click on the current rating, removes the stars. A kept photo stays kept.
-- `Space` or `Enter` accepts a suggestion, including its stars.
+- `Space` or `Enter` accepts a suggestion, with its stars if it has any.
 - `K` keeps a photo without adding stars.
 - `X` rejects a photo and removes its stars.
 - **Clear the decision** removes the stars and makes the photo undecided.

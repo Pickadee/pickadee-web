@@ -137,7 +137,8 @@ export function assessments(list: PhotoSummary[], remeasuring: Set<number>): Pho
       status: "done",
       facts,
       assessment: {
-        suggestion: { verdict: s.verdict, reasons: s.reasons, stars: s.stars, why: s.why },
+        // No stars until the visitor turns on Stars by sharpness, whatever the app gave: stars are the user's.
+        suggestion: { verdict: s.verdict, reasons: s.reasons, stars: 0, why: s.why },
         subjectVsBest: s.subjectVsBest,
         eyeVsBest: s.eyeVsBest,
         eyeVsSubject: s.eyeVsSubject,

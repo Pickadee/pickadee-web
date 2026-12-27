@@ -23,7 +23,7 @@ A burst is a run of frames shot one after another. Pickadee groups frames whose 
 ## Accept the suggestion
 
 1. Press `←` or `→` to look through the frames.
-2. Press `Enter`. Every undecided frame takes the decision of the group it is in. Kept frames get the suggested stars, and rejected frames get the suggested reasons.
+2. Press `Enter`. Every undecided frame takes the decision of the group it is in. Rejected frames get the suggested reasons. Kept frames get no stars, unless you turned on [Stars by sharpness](/docs/cull/stars).
 3. The next burst opens.
 
 `Space` accepts the suggestion for the frame on screen only. `Enter` waits until the whole burst has been analysed.
