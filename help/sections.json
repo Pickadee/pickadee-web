@@ -1,7 +1,7 @@
 {
   "title": "Pickadee help",
   "intro": "Answers to the questions photographers ask about Pickadee. Each page answers one question.",
-  "summary": "Pickadee is a free, open-source Windows app that culls wildlife photos on your own computer. It finds the sharpest frame of each burst, suggests which photos to reject, names the species and shows how much disk space the rejects take. Each page below answers one question about it, in plain Markdown.",
+  "summary": "Pickadee is a free, open-source app that culls wildlife photos on your own computer. It finds the sharpest frame of each burst, suggests which photos to reject, names the species and shows how much disk space the rejects take. Each page below answers one question about it, in plain Markdown.",
   "sections": [
     { "dir": "start", "title": "Getting started", "pages": [["install", "Install"], ["first-import", "Your first import"], ["files", "File types"], ["cameras", "Cameras"], ["library", "Your library"]] },
     { "dir": "cull", "title": "Culling", "pages": [["burst", "Cull a burst"], ["keys", "Keys"], ["reasons", "Reject reasons"], ["sharpness", "Sharpness"], ["stars", "Stars"], ["override", "Change a verdict"], ["videos", "Video clips"], ["export", "Send to your editor"]] },

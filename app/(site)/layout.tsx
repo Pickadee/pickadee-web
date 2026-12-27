@@ -3,7 +3,7 @@ import { site } from "@/lib/site";
 import { faces } from "../fonts";
 import "./site.css";
 
-const title = "Pickadee: cull wildlife photos on Windows";
+const title = "Pickadee: culling made easy";
 const description =
   "Pickadee sorts your wildlife photos into keeps and rejects and shows how much disk space the rejects take. It is free and open source, and it runs on your own computer.";
 

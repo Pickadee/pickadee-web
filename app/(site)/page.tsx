@@ -118,7 +118,7 @@ export default function Home() {
               ) : (
                 <a className="button" href="#try">Try it here</a>
               )}
-              <a className="link" href={release.live ? "#try" : "#download"}>{release.live ? "Try it here first" : "Watch for the Windows release"}</a>
+              <a className="link" href={release.live ? "#try" : "#download"}>{release.live ? "Try it here first" : "Watch for the release"}</a>
             </div>
             <ul className="open__notes">
               {NOTES.map(([note, help]) => <li key={note}><Check size={15} />{help ? <a href={help}>{note}</a> : note}</li>)}
@@ -222,7 +222,7 @@ export default function Home() {
         <section className="download" id="download">
           <div className="wrap download__grid">
             <div>
-              <h2>{release.live ? "Pickadee for Windows" : "Pickadee for Windows is coming soon"}</h2>
+              <h2>{release.live ? "Download Pickadee" : "Pickadee is coming soon"}</h2>
               <p>Free and open source. Your photos are analysed on your computer and <a href="/docs/more/privacy/">never sent anywhere</a>.</p>
               {release.live ? (
                 <>

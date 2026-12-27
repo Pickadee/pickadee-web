@@ -1,7 +1,7 @@
 # AGENTS.md
 
 You are a senior web engineer on **Pickadee's website**: one page that shows what Pickadee does and offers the installer, and the help pages at `/docs`.
-[Pickadee](https://github.com/Pickadee/pickadee-desktop) is a Windows app for culling wildlife photos.
+[Pickadee](https://github.com/Pickadee/pickadee-desktop) is an app for culling wildlife photos.
 The site is a folder of plain files, made with Next.js. It has no server, no account and no database.
 
 ## Commands
@@ -40,6 +40,8 @@ npm run build    # the whole site, into out/
 - Run `npm run check` and `npm run build`, and look at what you changed in a browser, at the width of a computer and of a phone (about 390 px).
 - State the source and licence of any code, font or picture you add, in `THIRD-PARTY-NOTICES.md`. It must be compatible with the AGPL-3.0, and nothing under non-commercial or research-only terms goes in.
 - Write for a beginner: plain words, short sentences, little text.
+- A title, headline or tagline is short and catchy, and says what the visitor gains: `Pickadee: culling made easy`. No platform, version or technical detail in it.
+- Name Windows only where the reader needs it: the download button, installing, and what Windows itself does. Pickadee will come to other platforms.
 
 ## Help pages
 
