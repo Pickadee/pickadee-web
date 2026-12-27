@@ -278,7 +278,7 @@
    "pick": false,
    "rank": 3,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 60% of the pick's"
@@ -317,7 +317,7 @@
    "pick": true,
    "rank": 1,
    "reasons": [],
-   "stars": 4,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Sharpest eye in the burst"
@@ -356,7 +356,7 @@
    "pick": false,
    "rank": 2,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 99% of the pick's"
@@ -397,7 +397,7 @@
    "pick": false,
    "rank": 4,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 59% of the pick's"
@@ -436,7 +436,7 @@
    "pick": false,
    "rank": 3,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 72% of the pick's"
@@ -475,7 +475,7 @@
    "pick": false,
    "rank": 4,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 57% of the pick's"
@@ -516,7 +516,7 @@
    "pick": true,
    "rank": 1,
    "reasons": [],
-   "stars": 4,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Sharpest eye in the burst"
@@ -557,7 +557,7 @@
    "pick": false,
    "rank": 2,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 79% of the pick's"
@@ -595,7 +595,7 @@
    "clipped": 0.062743462850998,
    "pick": false,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Passes every check"
@@ -633,7 +633,7 @@
    "clipped": 0.004694388936467155,
    "pick": false,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Passes every check"
@@ -672,7 +672,7 @@
    "pick": false,
    "rank": 4,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 81% of the pick's"
@@ -711,7 +711,7 @@
    "pick": false,
    "rank": 3,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 93% of the pick's"
@@ -750,7 +750,7 @@
    "pick": true,
    "rank": 1,
    "reasons": [],
-   "stars": 4,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Sharpest eye in the burst"
@@ -789,7 +789,7 @@
    "pick": false,
    "rank": 2,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 93% of the pick's"
@@ -827,7 +827,7 @@
    "clipped": 0.0,
    "pick": false,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Passes every check"
@@ -906,7 +906,7 @@
    "pick": true,
    "rank": 1,
    "reasons": [],
-   "stars": 4,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Sharpest eye in the burst"
@@ -945,7 +945,7 @@
    "pick": false,
    "rank": 2,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 98% of the pick's"
@@ -984,7 +984,7 @@
    "pick": false,
    "rank": 3,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 55% of the pick's"
@@ -1023,7 +1023,7 @@
    "pick": false,
    "rank": 4,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 46% of the pick's"
@@ -1062,7 +1062,7 @@
    "pick": true,
    "rank": 1,
    "reasons": [],
-   "stars": 4,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Sharpest eye in the burst"
@@ -1101,7 +1101,7 @@
    "pick": false,
    "rank": 2,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 71% of the pick's"
@@ -1140,7 +1140,7 @@
    "pick": false,
    "rank": 2,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 98% of the pick's"
@@ -1179,7 +1179,7 @@
    "pick": true,
    "rank": 1,
    "reasons": [],
-   "stars": 4,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Sharpest eye in the burst"
@@ -1217,7 +1217,7 @@
    "clipped": 5.7223072704323265e-05,
    "pick": false,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Passes every check"
@@ -1255,7 +1255,7 @@
    "clipped": 0.0003506191547998425,
    "pick": false,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Passes every check"
@@ -1294,7 +1294,7 @@
    "pick": false,
    "rank": 2,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 90% of the pick's"
@@ -1333,7 +1333,7 @@
    "pick": true,
    "rank": 1,
    "reasons": [],
-   "stars": 4,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Sharpest eye in the burst"
@@ -1371,7 +1371,7 @@
    "reasons": [
     "missed-focus"
    ],
-   "stars": 3,
+   "stars": 0,
    "verdict": "unsure",
    "why": [
     "AF point off the animal"
@@ -1410,7 +1410,7 @@
    "clipped": 0.0,
    "pick": false,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Passes every check"
@@ -1451,7 +1451,7 @@
    "reasons": [
     "missed-focus"
    ],
-   "stars": 3,
+   "stars": 0,
    "verdict": "unsure",
    "why": [
     "AF point off the animal"
@@ -1490,7 +1490,7 @@
    "clipped": 0.0,
    "pick": false,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Passes every check"
@@ -1531,7 +1531,7 @@
    "reasons": [
     "missed-focus"
    ],
-   "stars": 3,
+   "stars": 0,
    "verdict": "unsure",
    "why": [
     "Subject only 0.7× as sharp as the background"
@@ -1572,7 +1572,7 @@
    "reasons": [
     "missed-focus"
    ],
-   "stars": 3,
+   "stars": 0,
    "verdict": "unsure",
    "why": [
     "Subject only 0.6× as sharp as the background"
@@ -1611,7 +1611,7 @@
    "clipped": 0.0,
    "pick": false,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Passes every check"
@@ -1650,7 +1650,7 @@
    "clipped": 0.0,
    "pick": false,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Passes every check"
@@ -1689,7 +1689,7 @@
    "clipped": 2.5286240239511266e-05,
    "pick": false,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Passes every check"
@@ -1728,7 +1728,7 @@
    "pick": true,
    "rank": 1,
    "reasons": [],
-   "stars": 4,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Sharpest eye in the burst"
@@ -1767,7 +1767,7 @@
    "pick": false,
    "rank": 2,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 93% of the pick's"
@@ -1803,7 +1803,7 @@
    "pick": false,
    "rank": 3,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Subject at 126% of the pick's"
@@ -1842,7 +1842,7 @@
    "pick": false,
    "rank": 2,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 40% of the pick's"
@@ -1881,7 +1881,7 @@
    "pick": true,
    "rank": 1,
    "reasons": [],
-   "stars": 4,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Sharpest eye in the burst"
@@ -1922,7 +1922,7 @@
    "pick": false,
    "rank": 2,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 83% of the pick's"
@@ -1961,7 +1961,7 @@
    "pick": true,
    "rank": 1,
    "reasons": [],
-   "stars": 4,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Sharpest eye in the burst"
@@ -2000,7 +2000,7 @@
    "pick": true,
    "rank": 1,
    "reasons": [],
-   "stars": 4,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Sharpest eye in the burst"
@@ -2039,7 +2039,7 @@
    "pick": false,
    "rank": 2,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 52% of the pick's"
@@ -2078,7 +2078,7 @@
    "pick": false,
    "rank": 3,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 34% of the pick's"
@@ -2117,7 +2117,7 @@
    "pick": true,
    "rank": 1,
    "reasons": [],
-   "stars": 4,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Sharpest eye in the burst"
@@ -2156,7 +2156,7 @@
    "pick": false,
    "rank": 4,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 51% of the pick's"
@@ -2195,7 +2195,7 @@
    "pick": false,
    "rank": 5,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 24% of the pick's"
@@ -2234,7 +2234,7 @@
    "pick": false,
    "rank": 3,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 69% of the pick's"
@@ -2273,7 +2273,7 @@
    "pick": false,
    "rank": 2,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 93% of the pick's"
@@ -2311,7 +2311,7 @@
    "clipped": 7.133481709752897e-07,
    "pick": false,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Passes every check"
@@ -2350,7 +2350,7 @@
    "pick": false,
    "rank": 2,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 57% of the pick's"
@@ -2389,7 +2389,7 @@
    "pick": true,
    "rank": 1,
    "reasons": [],
-   "stars": 4,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Sharpest eye in the burst"
@@ -2428,7 +2428,7 @@
    "pick": false,
    "rank": 2,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 68% of the pick's"
@@ -2467,7 +2467,7 @@
    "pick": true,
    "rank": 1,
    "reasons": [],
-   "stars": 4,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Sharpest eye in the burst"
@@ -2506,7 +2506,7 @@
    "pick": false,
    "rank": 3,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 15% of the pick's"
@@ -2544,7 +2544,7 @@
    "clipped": 8.291090228618521e-07,
    "pick": false,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Passes every check"
@@ -2583,7 +2583,7 @@
    "pick": true,
    "rank": 1,
    "reasons": [],
-   "stars": 4,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Sharpest eye in the burst"
@@ -2624,7 +2624,7 @@
    "reasons": [
     "underexposed"
    ],
-   "stars": 3,
+   "stars": 0,
    "verdict": "unsure",
    "why": [
     "Eye at 42% of the pick's",
@@ -2664,7 +2664,7 @@
    "pick": false,
    "rank": 2,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 96% of the pick's"
@@ -2703,7 +2703,7 @@
    "pick": true,
    "rank": 1,
    "reasons": [],
-   "stars": 4,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Sharpest eye in the burst"
@@ -2742,7 +2742,7 @@
    "pick": false,
    "rank": 3,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 88% of the pick's"
@@ -2781,7 +2781,7 @@
    "pick": true,
    "rank": 1,
    "reasons": [],
-   "stars": 4,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Sharpest eye in the burst"
@@ -2820,7 +2820,7 @@
    "pick": false,
    "rank": 2,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 92% of the pick's"
@@ -2859,7 +2859,7 @@
    "pick": false,
    "rank": 4,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 81% of the pick's"
@@ -2898,7 +2898,7 @@
    "pick": false,
    "rank": 3,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 88% of the pick's"
@@ -2937,7 +2937,7 @@
    "pick": false,
    "rank": 2,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 94% of the pick's"
@@ -2976,7 +2976,7 @@
    "pick": true,
    "rank": 1,
    "reasons": [],
-   "stars": 4,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Sharpest eye in the burst"
@@ -3015,7 +3015,7 @@
    "pick": false,
    "rank": 4,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 46% of the pick's"
@@ -3054,7 +3054,7 @@
    "pick": true,
    "rank": 1,
    "reasons": [],
-   "stars": 4,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Sharpest eye in the burst"
@@ -3093,7 +3093,7 @@
    "pick": false,
    "rank": 2,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 76% of the pick's"
@@ -3132,7 +3132,7 @@
    "pick": true,
    "rank": 1,
    "reasons": [],
-   "stars": 4,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Sharpest eye in the burst"
@@ -3171,7 +3171,7 @@
    "pick": false,
    "rank": 2,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 98% of the pick's"
@@ -3210,7 +3210,7 @@
    "pick": false,
    "rank": 3,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 84% of the pick's"
@@ -3249,7 +3249,7 @@
    "pick": false,
    "rank": 2,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 85% of the pick's"
@@ -3290,7 +3290,7 @@
    "pick": true,
    "rank": 1,
    "reasons": [],
-   "stars": 4,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Sharpest eye in the burst"
@@ -3329,7 +3329,7 @@
    "pick": true,
    "rank": 1,
    "reasons": [],
-   "stars": 4,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Sharpest eye in the burst"
@@ -3368,7 +3368,7 @@
    "pick": false,
    "rank": 2,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 87% of the pick's"
@@ -3406,7 +3406,7 @@
    "clipped": 0.0,
    "pick": false,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Passes every check"
@@ -3445,7 +3445,7 @@
    "pick": true,
    "rank": 1,
    "reasons": [],
-   "stars": 4,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Sharpest eye in the burst"
@@ -3484,7 +3484,7 @@
    "pick": false,
    "rank": 2,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 96% of the pick's"
@@ -3523,7 +3523,7 @@
    "pick": true,
    "rank": 1,
    "reasons": [],
-   "stars": 4,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Sharpest eye in the burst"
@@ -3562,7 +3562,7 @@
    "pick": false,
    "rank": 2,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Eye at 98% of the pick's"
@@ -3600,7 +3600,7 @@
    "clipped": 0.0006806526806526806,
    "pick": false,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Passes every check"
@@ -3638,7 +3638,7 @@
    "clipped": 0.0014951112479790593,
    "pick": false,
    "reasons": [],
-   "stars": 3,
+   "stars": 0,
    "verdict": "keep",
    "why": [
     "Passes every check"

@@ -17,15 +17,6 @@ const edits = (demo) => ({
 
     // The demo starts with a new install's Keep cut-off: Settings shows it and a visitor can change it.
     ["  suggest: { keep_from: fresh ? 60 : 0, stars_from: null },", "  suggest: { keep_from: demo.KEEP_FROM, stars_from: null },"],
-    // The app applies that cut-off when a suggestion or a burst is accepted. The mock compared with the
-    // suggestions from before it, so Enter refused every burst with a frame under the cut-off ("This
-    // burst changed") and Space kept such a frame.
-    ["const pile = assessmentList.find((a) => a.photo === id)?.assessment?.pile;", "const pile = assessmentList.filter((a) => a.photo === id).map(withLines)[0]?.assessment?.pile;"],
-    ["const s = assessmentList.find((a) => a.photo === id)?.assessment?.suggestion;", "const s = assessmentList.filter((a) => a.photo === id).map(withLines)[0]?.assessment?.suggestion;"],
-    ["const s = assessmentList.find((a) => a.photo === before.id)?.assessment?.suggestion;", "const s = assessmentList.filter((a) => a.photo === before.id).map(withLines)[0]?.assessment?.suggestion;"],
-    ["const pile = assessmentList.find((a) => a.photo === before.id)?.assessment?.pile;", "const pile = assessmentList.filter((a) => a.photo === before.id).map(withLines)[0]?.assessment?.pile;"],
-    // A suggestion has no stars (demo.ts): accepting it keeps the photo and gives it none.
-    ["{ kind: \"stars\", stars: Math.max(s.stars, 1) }", "(s.stars ? { kind: \"stars\", stars: s.stars } : { kind: \"verdict\", verdict: \"keep\" })", ALL],
     // The import's analysis keeps the measured pace of about 100 photos a minute (the fast card
     // scenario of the site's screenshot has run 2.4 minutes).
     ['scenario === "cards-fresh" ? [412, 1184] : [0, 0];', 'scenario === "cards-fresh" ? [240, 1184] : [0, 0];'],
