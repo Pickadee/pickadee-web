@@ -157,7 +157,7 @@ button:disabled { cursor: default; opacity: 0.45; }
 .eye__text a { color: var(--text); }
 
 /* Species */
-.species { padding-top: clamp(100px, 16vh, 190px); }
+.find, .species { padding-top: clamp(100px, 16vh, 190px); }
 .species .split { margin-bottom: clamp(36px, 6vh, 64px); }
 /* Whole photos, two to a row: all four are 3:2, so each row is one height. Never wider than their
    largest files fill on a 2x screen (2400 px each, tools/build_photos.mjs). */
@@ -172,7 +172,7 @@ button:disabled { cursor: default; opacity: 0.45; }
 .shot { width: 100%; border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 40px 90px -50px #000; }
 /* A whole window is too small to read on a phone: a tap opens it at full size. */
 .shot-link { display: block; width: 100%; }
-.life .shot { margin-top: clamp(36px, 6vh, 64px); }
+.find .shot, .life .shot { margin-top: clamp(36px, 6vh, 64px); }
 
 /* The app itself, in the page */
 /* "Try it" lands on the heading, so the window under it is whole. */

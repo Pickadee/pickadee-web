@@ -24,6 +24,8 @@ interface Shot {
   /** The camera's file name. */
   file: string;
   species: string | null;
+  /** What the photo shows, for the search: its scene's photos are numbered best first. */
+  words?: string;
   /** How sure the engine was of that name, 0 to 1; null when the name is the maker's own correction. */
   p: number | null;
   /** The animal's eye and box, as fractions of the photo; null when there is none. */
@@ -175,8 +177,9 @@ const clipPicture = (id: number) => {
 };
 export const imageUrl = (id: number) => clipPicture(id) ?? large(nameOf(id))[0];
 export const thumbUrl = (id: number) => clipPicture(id) ?? small(nameOf(id));
-/** A card's thumbnails: one photo per burst of the days by the water, so the card reads as one outing. */
-const CARD: Name[] = SHOTS.filter((s) => !country(s.event) && (s.pick || (s.rank === undefined && s.verdict !== "reject"))).map((s) => s.name);
+/** A card's thumbnails: one photo per burst of the days by the water, so the card reads as one outing.
+ * The search's scene is left out: nine photos of one bird. */
+const CARD: Name[] = SHOTS.filter((s) => !country(s.event) && !s.words && (s.pick || (s.rank === undefined && s.verdict !== "reject"))).map((s) => s.name);
 export const cardThumbUrl = (index: number) => small(CARD[Math.abs(index) % CARD.length]);
 /** The app's portrait is a square cut around the animal; here the whole photo, which `aim` centres on
  * it. The `#p` marks it as a portrait for `aim`'s rules (the grid's tiles keep their own crop). */
@@ -249,16 +252,24 @@ function label(burst: number): string {
 export const sceneKey = (burst: number) => `${framesOf(burst)[0].event}:${label(burst)}`;
 export const SCENE_NAME: Record<string, string> = Object.fromEntries([...new Set(SHOTS.map((s) => s.burst))].map((b) => [sceneKey(b), label(b)]));
 
-/** Scene search: the bursts whose animal the words name ("lion", "owl", "bird", "cat"). */
+/** Scene search: the bursts that match the most of the words: an animal ("lion", "owl", "bird", "cat"),
+ * or what it does ("kingfisher flying"). The app compares the words with the pictures themselves. */
 export function sceneSearch(query: string, event: number | null, bursts: BurstSummary[], eventName: (id: number) => string): SceneResults {
   const words = query.toLowerCase().split(/\s+/).filter((w) => w.length > 2);
   const text = (s: Shot) => {
     const sp = s.species ? SPECIES[s.species] : null;
-    return [s.name, sp?.[0], sp?.[2] === "Felidae" ? "cat" : "", sp?.[4] === "Aves" || !sp ? "bird" : "mammal"].join(" ").toLowerCase();
+    return [s.name, s.words, sp?.[0], sp?.[2] === "Felidae" ? "cat" : "", sp?.[4] === "Aves" || !sp ? "bird" : "mammal"].join(" ").toLowerCase();
   };
   const mine = bursts.filter((b) => event === null || eventOf(b.photos[0]) === event);
+  const matched = (b: BurstSummary) => words.filter((w) => text(byId.get(b.photos[0])!).includes(w.replace(/s$/, ""))).length;
+  const most = Math.max(1, ...mine.map(matched));
+  const place = (b: BurstSummary) => {
+    const s = byId.get(b.photos[0])!;
+    return s.words ? Number(s.name.split("-").pop()) : 0;
+  };
   const hits = mine
-    .filter((b) => words.length > 0 && words.some((w) => text(byId.get(b.photos[0])!).includes(w.replace(/s$/, ""))))
+    .filter((b) => matched(b) === most)
+    .sort((a, b) => place(a) - place(b))
     .map((b, i) => {
       const photo = b.photos.find((id) => byId.get(id)!.pick) ?? b.photos[0];
       return { event: eventOf(photo)!, eventName: eventName(eventOf(photo)!), photo, orientation: 1, frames: b.photos.length, score: 0.2 - i * 0.004 };

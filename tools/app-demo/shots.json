@@ -139,6 +139,16 @@
    "西方秧鸡",
    "xī fāng yāng jī"
   ],
+  "white-throated kingfisher": [
+   "White-throated kingfisher",
+   "Halcyon smyrnensis",
+   "Alcedinidae",
+   "Coraciiformes",
+   "Aves",
+   "Martin-chasseur de Smyrne",
+   "白胸翡翠",
+   "bái xiōng fěi cuì"
+  ],
   "lilac-breasted roller": [
    "Lilac-breasted roller",
    "Coracias caudatus",
@@ -1338,6 +1348,362 @@
    "subjectVsBackground": 1.612
   },
   {
+   "id": 301,
+   "name": "flight-9",
+   "event": 3,
+   "burst": 135,
+   "at": "2026-10-12T14:00:00",
+   "ms": 789,
+   "file": "DSC01741.ARW",
+   "species": "white-throated kingfisher",
+   "words": "flying",
+   "p": 0.24,
+   "eye": null,
+   "box": [
+    0.4599,
+    0.3748,
+    0.5442,
+    0.433
+   ],
+   "edges": [],
+   "clipped": 0.0,
+   "pick": false,
+   "reasons": [
+    "missed-focus"
+   ],
+   "stars": 3,
+   "verdict": "unsure",
+   "why": [
+    "AF point off the animal"
+   ],
+   "iso": 3200,
+   "exposure": "1/2500",
+   "fNumber": 8.0,
+   "focal": 800,
+   "eyeVsBest": null,
+   "subjectVsBest": null,
+   "eyeVsSubject": null,
+   "subjectVsBackground": 0.702
+  },
+  {
+   "id": 302,
+   "name": "flight-1",
+   "event": 3,
+   "burst": 136,
+   "at": "2026-10-12T14:20:00",
+   "ms": 789,
+   "file": "_DSC2820.ARW",
+   "species": "white-throated kingfisher",
+   "words": "flying",
+   "p": 0.98,
+   "eye": [
+    0.4934,
+    0.6739
+   ],
+   "box": [
+    0.4552,
+    0.6437,
+    0.5346,
+    0.7396
+   ],
+   "edges": [],
+   "clipped": 0.0,
+   "pick": false,
+   "reasons": [],
+   "stars": 3,
+   "verdict": "keep",
+   "why": [
+    "Passes every check"
+   ],
+   "iso": 800,
+   "exposure": "1/3200",
+   "fNumber": 8.0,
+   "focal": 790,
+   "eyeVsBest": null,
+   "subjectVsBest": null,
+   "eyeVsSubject": 0.7,
+   "subjectVsBackground": 0.716
+  },
+  {
+   "id": 303,
+   "name": "flight-2",
+   "event": 3,
+   "burst": 137,
+   "at": "2026-10-12T14:40:00",
+   "ms": 789,
+   "file": "_DSC3410.ARW",
+   "species": "white-throated kingfisher",
+   "words": "flying",
+   "p": null,
+   "eye": [
+    0.4162,
+    0.6086
+   ],
+   "box": [
+    0.3894,
+    0.5924,
+    0.4729,
+    0.6929
+   ],
+   "edges": [],
+   "clipped": 0.0,
+   "pick": false,
+   "reasons": [
+    "missed-focus"
+   ],
+   "stars": 3,
+   "verdict": "unsure",
+   "why": [
+    "AF point off the animal"
+   ],
+   "iso": 500,
+   "exposure": "1/3200",
+   "fNumber": 7.1,
+   "focal": 569,
+   "eyeVsBest": null,
+   "subjectVsBest": null,
+   "eyeVsSubject": 0.326,
+   "subjectVsBackground": 0.702
+  },
+  {
+   "id": 304,
+   "name": "flight-7",
+   "event": 3,
+   "burst": 138,
+   "at": "2026-10-12T15:00:00",
+   "ms": 789,
+   "file": "_DSC4387.ARW",
+   "species": "white-throated kingfisher",
+   "words": "flying",
+   "p": 0.79,
+   "eye": [
+    0.5984,
+    0.2525
+   ],
+   "box": [
+    0.5693,
+    0.1702,
+    0.7263,
+    0.3385
+   ],
+   "edges": [],
+   "clipped": 0.0,
+   "pick": false,
+   "reasons": [],
+   "stars": 3,
+   "verdict": "keep",
+   "why": [
+    "Passes every check"
+   ],
+   "iso": 400,
+   "exposure": "1/3200",
+   "fNumber": 8.0,
+   "focal": 670,
+   "eyeVsBest": null,
+   "subjectVsBest": null,
+   "eyeVsSubject": 0.938,
+   "subjectVsBackground": 0.855
+  },
+  {
+   "id": 305,
+   "name": "flight-4",
+   "event": 3,
+   "burst": 139,
+   "at": "2026-10-12T15:14:09",
+   "ms": 653,
+   "file": "_DSC4937.ARW",
+   "species": "white-throated kingfisher",
+   "words": "flying",
+   "p": null,
+   "eye": [
+    0.638,
+    0.5696
+   ],
+   "box": [
+    0.558,
+    0.4961,
+    0.66,
+    0.5908
+   ],
+   "edges": [],
+   "clipped": 0.0,
+   "pick": false,
+   "reasons": [
+    "missed-focus"
+   ],
+   "stars": 3,
+   "verdict": "unsure",
+   "why": [
+    "Subject only 0.7× as sharp as the background"
+   ],
+   "iso": 640,
+   "exposure": "1/3200",
+   "fNumber": 7.1,
+   "focal": 588,
+   "eyeVsBest": null,
+   "subjectVsBest": null,
+   "eyeVsSubject": 0.222,
+   "subjectVsBackground": 0.668
+  },
+  {
+   "id": 306,
+   "name": "flight-3",
+   "event": 3,
+   "burst": 140,
+   "at": "2026-10-12T15:30:00",
+   "ms": 63,
+   "file": "_DSC5433.ARW",
+   "species": "white-throated kingfisher",
+   "words": "flying",
+   "p": 0.95,
+   "eye": [
+    0.4955,
+    0.3722
+   ],
+   "box": [
+    0.4231,
+    0.3633,
+    0.573,
+    0.4881
+   ],
+   "edges": [],
+   "clipped": 0.0,
+   "pick": false,
+   "reasons": [
+    "missed-focus"
+   ],
+   "stars": 3,
+   "verdict": "unsure",
+   "why": [
+    "Subject only 0.6× as sharp as the background"
+   ],
+   "iso": 640,
+   "exposure": "1/3200",
+   "fNumber": 8.0,
+   "focal": 800,
+   "eyeVsBest": null,
+   "subjectVsBest": null,
+   "eyeVsSubject": 0.591,
+   "subjectVsBackground": 0.596
+  },
+  {
+   "id": 307,
+   "name": "flight-8",
+   "event": 3,
+   "burst": 141,
+   "at": "2026-10-12T15:40:39",
+   "ms": 61,
+   "file": "_DSC5700.ARW",
+   "species": "white-throated kingfisher",
+   "words": "flying",
+   "p": 0.95,
+   "eye": [
+    0.7685,
+    0.5867
+   ],
+   "box": [
+    0.5608,
+    0.5141,
+    0.9369,
+    0.6856
+   ],
+   "edges": [],
+   "clipped": 0.0,
+   "pick": false,
+   "reasons": [],
+   "stars": 3,
+   "verdict": "keep",
+   "why": [
+    "Passes every check"
+   ],
+   "iso": 1000,
+   "exposure": "1/3200",
+   "fNumber": 8.0,
+   "focal": 795,
+   "eyeVsBest": null,
+   "subjectVsBest": null,
+   "eyeVsSubject": 0.193,
+   "subjectVsBackground": 0.879
+  },
+  {
+   "id": 308,
+   "name": "flight-6",
+   "event": 3,
+   "burst": 142,
+   "at": "2026-10-12T15:41:51",
+   "ms": 749,
+   "file": "_DSC5849.ARW",
+   "species": "white-throated kingfisher",
+   "words": "flying",
+   "p": 0.66,
+   "eye": [
+    0.8559,
+    0.5196
+   ],
+   "box": [
+    0.7364,
+    0.3829,
+    0.9411,
+    0.7011
+   ],
+   "edges": [],
+   "clipped": 0.0,
+   "pick": false,
+   "reasons": [],
+   "stars": 3,
+   "verdict": "keep",
+   "why": [
+    "Passes every check"
+   ],
+   "iso": 800,
+   "exposure": "1/3200",
+   "fNumber": 8.0,
+   "focal": 800,
+   "eyeVsBest": null,
+   "subjectVsBest": null,
+   "eyeVsSubject": 0.063,
+   "subjectVsBackground": 0.855
+  },
+  {
+   "id": 309,
+   "name": "flight-5",
+   "event": 3,
+   "burst": 143,
+   "at": "2026-10-12T15:48:28",
+   "ms": 550,
+   "file": "_DSC6216.ARW",
+   "species": "white-throated kingfisher",
+   "words": "flying",
+   "p": 0.78,
+   "eye": [
+    0.6624,
+    0.4349
+   ],
+   "box": [
+    0.6076,
+    0.3005,
+    0.779,
+    0.5086
+   ],
+   "edges": [],
+   "clipped": 2.5286240239511266e-05,
+   "pick": false,
+   "reasons": [],
+   "stars": 3,
+   "verdict": "keep",
+   "why": [
+    "Passes every check"
+   ],
+   "iso": 640,
+   "exposure": "1/3200",
+   "fNumber": 8.0,
+   "focal": 800,
+   "eyeVsBest": null,
+   "subjectVsBest": null,
+   "eyeVsSubject": 0.824,
+   "subjectVsBackground": 2.213
+  },
+  {
    "id": 3,
    "name": "waders-1",
    "event": 3,
@@ -1377,7 +1743,7 @@
    "subjectVsBackground": 4.195
   },
   {
-   "id": 301,
+   "id": 310,
    "name": "waders-2",
    "event": 3,
    "burst": 113,
@@ -1416,7 +1782,7 @@
    "subjectVsBackground": 4.35
   },
   {
-   "id": 302,
+   "id": 311,
    "name": "waders-3",
    "event": 3,
    "burst": 113,
@@ -1452,7 +1818,7 @@
    "subjectVsBackground": 4.677
   },
   {
-   "id": 303,
+   "id": 312,
    "name": "waders-4",
    "event": 3,
    "burst": 114,
@@ -1491,7 +1857,7 @@
    "subjectVsBackground": 1.408
   },
   {
-   "id": 304,
+   "id": 313,
    "name": "waders-5",
    "event": 3,
    "burst": 114,
@@ -1530,7 +1896,7 @@
    "subjectVsBackground": 1.518
   },
   {
-   "id": 305,
+   "id": 314,
    "name": "waders-6",
    "event": 3,
    "burst": 115,
@@ -1571,7 +1937,7 @@
    "subjectVsBackground": 0.826
   },
   {
-   "id": 306,
+   "id": 315,
    "name": "waders-7",
    "event": 3,
    "burst": 115,

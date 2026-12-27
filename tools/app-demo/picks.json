@@ -1,5 +1,5 @@
 {
-  "note": "The demo's events. An event is one outing: its name is made up and says no real place. It holds several scenes, one animal each; a scene's slug names its photo files. Photo and clip ids are the maker's own Pickadee catalog's (tools/app-demo/from_catalog.py reads them). The days and the times of day are made up: an event starts at 07:40 and a scene 40 minutes after the one before, unless the scene says its own start.",
+  "note": "The demo's events. An event is one outing: its name is made up and says no real place. It holds several scenes, one animal each; a scene's slug names its photo files. Photo and clip ids are the maker's own Pickadee catalog's (tools/app-demo/from_catalog.py reads them). The days and the times of day are made up: an event starts at 07:40 and a scene 40 minutes after the one before, unless the scene says its own start. A scene's words are what its photos show, for the demo's search; its photos are then in the order the app's own search gave them, best first.",
   "events": [
     { "name": "Morning at the lake", "day": "2026-10-18", "country": "", "cover": 2014, "scenes": [
       { "slug": "mallard", "photos": [2013, 2014, 2016, 2017], "clips": [{ "video": 2414, "start": 0, "seconds": 6 }] },
@@ -12,6 +12,8 @@
       { "slug": "plains", "photos": [17775, 17777, 19192, 19193, 17356, 17357] }
     ] },
     { "name": "Low tide", "day": "2026-10-12", "country": "", "cover": 6093, "scenes": [
+      { "slug": "flight", "start": "14:00", "words": "flying", "photos": [75850, 76440, 72108, 77967, 72873, 72507, 77417, 72358, 68370],
+        "species": { "name": "White-throated kingfisher", "scientific": "Halcyon smyrnensis", "family": "Alcedinidae", "order": "Coraciiformes", "class": "Aves", "fr": "Martin-chasseur de Smyrne", "zh": "白胸翡翠", "pinyin": "bái xiōng fěi cuì" } },
       { "slug": "waders", "start": "16:30", "photos": [6093, 6094, 6095, 6456, 6457, 6776, 6777] }
     ] },
     { "name": "Day and night drive", "day": "2026-02-19", "country": "TZ", "cover": 17384, "scenes": [

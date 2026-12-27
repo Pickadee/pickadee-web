@@ -37,9 +37,10 @@ const SHOTS = [
   { name: "cull", query: "?screen=cull&event=1", size: SMALL, steps: ["wait:1500", "click:Show the eye and the animal (B)", "wait:600", "zoom:140,600,-100", "zoom:140,600,-150", "wait:1200"] },
   // The import panel before and during a copy. The finished one is not on the page: it is nearly empty.
   { name: "card-1", query: "?screen=import", steps: ["wait:1200"], size: [1440, 760], crop: ".drawer" },
-  // A fast card reader (190 MB/s): at that speed the page's own figures hold (3,000 photos in half an hour).
+  // A fast card reader (190 MB/s).
   { name: "card-2", query: "?scenario=importing-fast", steps: ["wait:700", "click:Show the import", "wait:900"], size: [1440, 760], crop: ".drawer" },
   { name: "lifelist", query: "?screen=lifelist", size: SMALL, steps: ["wait:900"] },
+  { name: "search", query: "?screen=search&q=kingfisher%20flying", size: SMALL, steps: ["wait:1200"] },
 
   // The help pages' pictures, each named in a page of help/.
   // A burst of five, three kept and two rejected, on a frame that has its species.

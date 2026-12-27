@@ -18,15 +18,17 @@ const SPECIES: { photo: PhotoName; name: string; latin: string; alt: string }[] 
 const NOTES: [note: string, help?: string][] = [["Free"], ["No account"], ["Privacy first", "/docs/more/privacy/"], ["Works offline", "/docs/start/install/"]];
 
 // Every feature below is in the released app named in lib/site.ts: check them again when the version changes.
-// Three to a section: the rest is in the help, which each section links to.
+// Three to a section, and six for the culling itself: the rest is in the help, which each section links to.
 type Feature = [title: string, text: React.ReactNode];
 
-// The speed is the engine's measured rate, rounded.
-// Publish the round figure only, never the machine it was measured on.
+// No time is given for sorting a card: it depends on the visitor's computer.
 const TIME: Feature[] = [
   ["Skip the blurry ones", "Choose how sharp a frame must be against its burst’s best. Softer ones are already set aside when you open a burst, each marked with its reason."],
   ["The sharpest eye comes first", <>Each burst opens on its best photo, so you can stop playing spot the difference. <kbd>Z</kbd> shows that eye at full size.</>],
   ["One key per burst", <>Press <kbd>Enter</kbd> and the whole burst is sorted. <kbd>Shift</kbd> <kbd>K</kbd> keeps the photo you prefer and rejects the others. <kbd>Ctrl</kbd> <kbd>Z</kbd> takes a decision back.</>],
+  ["Start while the card copies", "The photos you starred in the camera arrive first, so you can begin culling straight away."],
+  ["Straight to your editor", "Send your keepers to the editor you already use, or save JPEGs cropped to the animal."],
+  ["Your clips too", "Play them in slow motion and sort them with the same keys as your photos."],
 ];
 
 // "Event" is the app's word for one outing's photos (help/card/events.md).
@@ -50,9 +52,16 @@ const CARD: Feature[] = [
   ["An import only adds files", "Nothing in your library is deleted, and a camera file is never changed or renamed. You can also leave the card as it is."],
 ];
 
+// pickadee-desktop ui/src/views/Search.svelte; help/names/search.md.
+const SEARCH: Feature[] = [
+  ["Describe the moment", "Try “heron catching a fish” or “cormorant drying its wings”. You can type in French, Chinese and other languages too."],
+  ["Every outing at once", "Search all your events or only one. Each burst shows once, by the frame that fits your words best."],
+  ["It runs on your computer", "The search works offline. Your photos and the words you type are not sent anywhere."],
+];
+
 const FIND: Feature[] = [
   ["The name is saved with the photo", "Each name is saved as a keyword beside the raw, so your editor and your catalogue can search it too."],
-  ["Find the photo you remember", <>Press <kbd>Ctrl</kbd> <kbd>K</kbd> and type an animal, or a scene such as “bird with a fish”.</>],
+  ["Tell it from its look-alikes", "Open a species to see what to look for, and which animals it is easily confused with. More than 1,200 species have these notes."],
   ["Spot the threatened species", "Animals listed as vulnerable or worse are flagged while you cull."],
 ];
 
@@ -60,7 +69,7 @@ const FIND: Feature[] = [
 const LIFE: Feature[] = [
   ["See what is left to find", "Switch between the species you have and the ones still missing in a country or in the whole world."],
   ["83 packs to complete", "Collect every kingfisher or every wild cat. Finish a pack for one country, then for the whole world."],
-  ["Keep every first sighting", "Each species has a page with the day you first saw it and how to tell it apart. Search in English, French, Chinese or pinyin."],
+  ["Keep every first sighting", "Each species has a page with the day you first saw it and your photos of it. Search in English, French, Chinese or pinyin."],
 ];
 
 function Facts({ items, className }: { items: Feature[]; className: string }) {
@@ -73,7 +82,7 @@ function Facts({ items, className }: { items: Feature[]; className: string }) {
   );
 }
 
-/** A section's three features, and the help pages that hold the rest. */
+/** A section's features, and the help pages that hold the rest. */
 function Features({ items, more }: { items: Feature[]; more?: [title: string, page: string][] }) {
   return (
     <>
@@ -120,8 +129,8 @@ export default function Home() {
 
         <section className="time" id="features">
           <div className="wrap split">
-            <h2>3,000 photos, sorted in about <em>half an hour</em>.</h2>
-            <p>Each photo is checked for focus and exposure, and you can start culling before the last one is done.</p>
+            <h2>3,000 photos, <em>already sorted</em>.</h2>
+            <p>Pickadee finds the animal in each photo. It compares how sharp it is across the burst, and catches missed focus and bad exposure too. The rejects are set aside with their reasons, and you change what you like.</p>
           </div>
           <Features items={TIME} more={[["How do I cull a burst?", "/docs/cull/burst/"], ["How do I send my keepers to my editor?", "/docs/cull/export/"]]} />
         </section>
@@ -131,7 +140,7 @@ export default function Home() {
           <div className="eye__text">
             <h2>Is the eye <em>sharp</em>?</h2>
             <p>Pickadee finds a bird&rsquo;s eye and measures how sharp it is. One key shows you that spot of the raw at full size. For other animals it measures the whole animal, or the eye you mark yourself.</p>
-            <p>It judges focus and exposure. A shut eye or an animal cut off by the frame is yours to judge. <a href="/docs/cull/sharpness/">How does Pickadee judge sharpness?</a></p>
+            <p>A shut eye or an animal cut off by the frame is yours to judge. <a href="/docs/cull/sharpness/">How does Pickadee judge sharpness?</a></p>
           </div>
         </section>
 
@@ -176,6 +185,15 @@ export default function Home() {
           </div>
         </section>
 
+        <section className="find" id="search">
+          <div className="wrap split">
+            <h2>Find a photo by <em>describing</em> it</h2>
+            <p>Press <kbd>Ctrl</kbd> <kbd>K</kbd> and type “kingfisher flying”. Pickadee compares your words with the pictures themselves, so you have nothing to tag first.</p>
+          </div>
+          <div className="wrap"><Shot name="search" width={1200} height={750} shown="(min-width: 1340px) 1200px, 94vw" alt="Pickadee’s search for “kingfisher flying”: photos of a blue and brown kingfisher in flight over the water, one for each burst" open /></div>
+          <Features items={SEARCH} more={[["How do I find a photo?", "/docs/names/search/"]]} />
+        </section>
+
         <section className="species" id="species">
           <div className="wrap split">
             <h2>It <em>names</em> what you saw</h2>
@@ -197,7 +215,7 @@ export default function Home() {
             <h2>A life list made from <em>your photos</em></h2>
             <p>Every species Pickadee names in your photos joins your list without you typing anything.</p>
           </div>
-          <div className="wrap"><Shot name="lifelist" width={1200} height={750} shown="(min-width: 1340px) 1200px, 94vw" alt="Pickadee’s life list: 20 species seen, each with its photo and its names in three languages" open /></div>
+          <div className="wrap"><Shot name="lifelist" width={1200} height={750} shown="(min-width: 1340px) 1200px, 94vw" alt="Pickadee’s life list: 21 species seen, each with its photo and its names in three languages" open /></div>
           <Features items={LIFE} />
         </section>
 

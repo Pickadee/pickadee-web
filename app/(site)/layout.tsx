@@ -5,7 +5,7 @@ import "./site.css";
 
 const title = "Pickadee: cull wildlife photos on Windows";
 const description =
-  "Sort 3,000 wildlife photos in about half an hour and see how much disk space the rejects take. Pickadee is free and open source, and it runs on your own computer.";
+  "Pickadee sorts your wildlife photos into keeps and rejects and shows how much disk space the rejects take. It is free and open source, and it runs on your own computer.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),

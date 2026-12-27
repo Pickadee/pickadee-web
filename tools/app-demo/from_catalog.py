@@ -205,6 +205,7 @@ def main():
                 "ms": t % 1000,
                 "file": original,
                 "species": key,
+                **({"words": scene["words"]} if scene.get("words") else {}),
                 # How sure the app says it is of this name: its figure for the burst, the same on every frame.
                 # None when the name is not one of the burst's three, as with a name corrected by hand.
                 "p": next((g["p"] for g in named[pid]["_guesses"] if g["name"].lower() == key), None),
