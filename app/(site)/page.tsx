@@ -110,8 +110,8 @@ export default function Home() {
       <main id="main">
         <section className="open" id="top">
           <div className="open__pitch">
-            <h1>Culling sucks.<br />Skip the <em>first&nbsp;pass</em>.</h1>
-            <p>You come home with 3,000 wildlife photos. You import them, get a coffee, and Pickadee has already picked the best ones. You delete the rest and get your storage back.</p>
+            <h1>Photo culling sucks.<br />Pickadee picks your <em>best&nbsp;shots</em>.</h1>
+            <p>You come home with 3,000 wildlife photos. You import them, get a coffee, and it&apos;s done. You delete the rest and get your storage back.</p>
             <div className="actions">
               {release.live ? (
                 <a className="button" href={release.url}><Down />Download for Windows</a>
