@@ -12,7 +12,8 @@
     "prebuild": "node tools/docs/sync.mjs",
     "build": "next build",
     "postbuild": "node tools/flat_segments.mjs && pagefind --site out --output-path out/_pagefind",
-    "check": "tsc --noEmit"
+    "check": "tsc --noEmit",
+    "results": "npm --prefix interest run results"
   },
   "dependencies": {
     "next": "^16.2.6",
