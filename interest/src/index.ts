@@ -1,12 +1,12 @@
 // Counts who wants Pickadee on which platform, and keeps the email of those who offer one.
-// A click stores nothing about the visitor: only the day's count for that platform goes up.
+// A click counts once per address, platform and day. The address is never stored: only its hash
+// with a salt drawn that day, and both are deleted the day after.
 import { env } from "cloudflare:workers";
 
 const ORIGINS = ["https://pickadee.org", "https://www.pickadee.org", "http://localhost:3000"];
 const PLATFORMS = new Set(["windows", "mac"]);
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-// shortcut: nothing limits how often one visitor posts, add a Cloudflare rate limiting rule if the counts get stuffed.
 export default {
 	async fetch(request) {
 		const origin = request.headers.get("Origin") ?? "";
@@ -45,6 +45,28 @@ export default {
 
 		const { pathname } = new URL(request.url);
 		if (pathname === "/want") {
+			// shortcut: a script with many IPv6 addresses still counts once per address, cut them to their first half if the counts get stuffed.
+			const address = request.headers.get("CF-Connecting-IP") ?? "";
+			const [, , , salts] = await env.DB.batch<{ salt: string }>([
+				env.DB.prepare("DELETE FROM seen WHERE day < ?").bind(day),
+				env.DB.prepare("DELETE FROM salts WHERE day < ?").bind(day),
+				env.DB.prepare("INSERT OR IGNORE INTO salts (day, salt) VALUES (?, ?)").bind(
+					day,
+					crypto.randomUUID(),
+				),
+				env.DB.prepare("SELECT salt FROM salts WHERE day = ?").bind(day),
+			]);
+			const digest = await crypto.subtle.digest(
+				"SHA-256",
+				new TextEncoder().encode(`${salts.results[0].salt} ${platform} ${address}`),
+			);
+			const who = btoa(String.fromCharCode(...new Uint8Array(digest)));
+			const first = await env.DB.prepare("INSERT OR IGNORE INTO seen (day, who) VALUES (?, ?)")
+				.bind(day, who)
+				.run();
+			if (first.meta.changes === 0) {
+				return reply(204);
+			}
 			await env.DB.prepare(
 				"INSERT INTO wants (day, platform, count) VALUES (?, ?, 1) ON CONFLICT (day, platform) DO UPDATE SET count = count + 1",
 			)
