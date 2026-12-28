@@ -51,6 +51,24 @@ kbd { display: inline-block; min-width: 1.7em; padding: 0.1em 0.45em; border: 1p
 .button--dark:hover { background: #3a2e28; }
 .link { display: inline-flex; align-items: center; min-height: 44px; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 22px; }
+/* "I want it on Windows / Mac", at the top and in the download section */
+.interest { max-width: 30rem; }
+.interest__row { display: flex; flex-wrap: wrap; gap: 10px; }
+.interest__row + .interest__row { margin-top: 12px; }
+.interest__row .button { flex: 0 1 auto; min-width: 7rem; }
+.interest__ask { align-self: center; margin-right: 4px; font-weight: 600; }
+.interest form .button { flex: none; }
+.interest input { flex: 1 1 12rem; min-width: 0; min-height: 50px; padding: 0 16px; border: 1px solid color-mix(in srgb, currentColor 45%, transparent); border-radius: 10px; background: color-mix(in srgb, currentColor 7%, transparent); color: inherit; font: inherit; }
+.interest input::placeholder { color: color-mix(in srgb, currentColor 65%, transparent); }
+.button--done, .button--done:hover { background: none; box-shadow: inset 0 0 0 2px currentColor; color: inherit; cursor: default; }
+.interest__done { display: flex; align-items: flex-start; gap: 8px; margin-top: 14px; font-weight: 600; }
+.interest__done:empty { display: none; }
+.interest__done svg { flex: none; margin-top: 0.4em; }
+.open .interest { display: grid; justify-items: center; gap: 12px; max-width: none; }
+.open .interest__row { justify-content: center; align-items: center; margin: 0; }
+.open .interest form { width: min(30rem, 100%); }
+.open .interest .link { min-height: 0; }
+.open .interest__done { margin: 0; text-align: left; }
 
 /* Top bar */
 .bar { position: fixed; z-index: 10; inset: 0 0 auto; display: flex; align-items: center; gap: 24px; height: var(--bar); padding-inline: clamp(16px, 2.2vw, 32px); background: var(--ground); }

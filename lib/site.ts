@@ -11,6 +11,8 @@ export const site = {
   github: "https://github.com/Pickadee",
   /** Where the installer will appear: the page to watch until it does. */
   releases: "https://github.com/Pickadee/pickadee-desktop/releases",
+  /** Counts who wants Pickadee on which platform, and takes an email from those who offer one (interest/). */
+  interest: "https://api.pickadee.org",
   /** Where the header's Contact link goes. */
   contact: "https://github.com/Pickadee/pickadee-desktop/issues",
   /** The picture a shared link shows (app/opengraph-image.jpg). Each layout names it: a layout that sets

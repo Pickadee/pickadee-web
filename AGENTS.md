@@ -2,7 +2,7 @@
 
 You are a senior web engineer on **Pickadee's website**: one page that shows what Pickadee does and offers the installer, and the help pages at `/docs`.
 [Pickadee](https://github.com/Pickadee/pickadee-desktop) is an app for culling wildlife photos.
-The site is a folder of plain files, made with Next.js. It has no server, no account and no database.
+The site is a folder of plain files, made with Next.js. It has no server and no account. Its one outside call is to the small service in `interest/`, which counts who wants Pickadee on which platform and keeps the email of those who offer one.
 
 ## Commands
 

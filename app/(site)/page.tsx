@@ -1,5 +1,6 @@
 import { AppDemo } from "@/components/AppDemo";
 import { EyeLens } from "@/components/EyeLens";
+import { Interest } from "@/components/Interest";
 import { Check, Down, Mark } from "@/components/Icons";
 import { Photo, type PhotoName } from "@/components/Photo";
 import { Shot } from "@/components/Shot";
@@ -111,14 +112,14 @@ export default function Home() {
           <div className="open__pitch">
             <h1>Photo culling sucks.<br />Pickadee picks your <em>best&nbsp;shots</em>.</h1>
             <p>You come home with 3,000 wildlife photos. You import them, get a coffee, and it&apos;s done. You delete the rest and get your storage back.</p>
-            <div className="actions">
-              {release.live ? (
+            {release.live ? (
+              <div className="actions">
                 <a className="button" href={release.url}><Down />Download for Windows</a>
-              ) : (
-                <a className="button" href="#try">Try it here</a>
-              )}
-              <a className="link" href={release.live ? "#try" : "#download"}>{release.live ? "Try it here first" : "Watch for the release"}</a>
-            </div>
+                <a className="link" href="#try">Try it here first</a>
+              </div>
+            ) : (
+              <Interest><a className="link" href="#try">Try it here first</a></Interest>
+            )}
             <ul className="open__notes">
               {NOTES.map(([note, help]) => <li key={note}><Check size={15} />{help ? <a href={help}>{note}</a> : note}</li>)}
             </ul>
@@ -228,10 +229,7 @@ export default function Home() {
                   <p className="download__note">It updates itself after the first install. Windows may say it &ldquo;protected your PC&rdquo;, because the installer isn&rsquo;t signed yet. Choose <b>More info</b>, then <b>Run anyway</b>.</p>
                 </>
               ) : (
-                <>
-                  <a className="button button--dark" href={site.releases}>Watch for the release on GitHub</a>
-                  <p className="download__note">On that page, choose <b>Watch</b>, <b>Custom</b>, then <b>Releases</b>, and GitHub emails you when it is out. Without an account, follow the <a href={`${site.releases}.atom`}>release feed</a>.</p>
-                </>
+                <Interest dark />
               )}
               <p className="download__note">It opens raw files from Sony, Canon, Nikon, Fujifilm and more, plus JPG and HEIF photos. <a href="/docs/start/files/">Which files does Pickadee open?</a></p>
             </div>
