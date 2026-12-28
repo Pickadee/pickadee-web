@@ -14,8 +14,6 @@ const PAGE = {
   "kingfisher-6": [640, 960, 1600, 2400, 6192], // the lens shows it at full size
   // The species wall: up to 1,200 px wide each (site.css), so 2400 for a 2x screen.
   ...Object.fromEntries(["roller-8", "plains-1", "leopard-3", "flamingos-6"].map((n) => [n, [640, 960, 1600, 2400]])),
-  // The eight of the phone's quiz (components/Trial.tsx).
-  ...Object.fromEntries(["owl-2", "cranes-1", "robin-3", "elephants-1", "waders-4", "weavers-1", "coots-2", "lions-3"].map((n) => [n, [320, 640, 1280, 1600]])),
 };
 const { shots } = JSON.parse(await readFile(path.join(import.meta.dirname, "app-demo", "shots.json"), "utf8"));
 // An event's cover (its id is the event's) is the photo the demo opens on: one size larger.

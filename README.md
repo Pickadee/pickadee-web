@@ -38,9 +38,7 @@ node tools/build_photos.mjs photo-exports             # the web sizes, and photo
 
 Run them on the computer that has Pickadee and its library (set `PICKADEE_LIBRARY_HOST` to reach the library's server by
 another address). `photo-exports/` is git-ignored: `public/photos` and `public/clips` are what the site needs.
-`tools/build_photos.mjs` lists the photos the page itself shows and removes any photo no longer listed. The
-verdicts in the eight-photo demo are the ones in `tools/app-demo/shots.json`, which `from_catalog.py` gets from
-Pickadee itself, with a new install's Keep cut-off (60%) on top.
+`tools/build_photos.mjs` lists the photos the page itself shows and removes any photo no longer listed.
 
 Before adding a photo, look at it: wildlife only, with no building, skyline, person, vehicle or sign in the frame.
 
@@ -86,8 +84,7 @@ to try it, not `npm run dev`. `zod` is held at 4.1.12 in `package.json`: Nextra 
 | `help/` | The help pages: the ones to edit |
 | `content/`, `public/docs`, `public/llms.txt` | Written by `tools/docs/sync.mjs`: do not edit |
 | `app/fonts.ts` | The typefaces, shared by both layouts |
-| `components/AppDemo.tsx` | "Try it here": the app in the page, on windows 1000 px wide and more |
-| `components/Trial.tsx` | The eight-photo demo that phones get instead |
+| `components/AppDemo.tsx` | "Try it here": the app in the page, or over the whole screen on a phone |
 | `components/Shot.tsx` | A screenshot from `public/shots` |
 | `components/EyeLens.tsx` | The lens at 100% |
 

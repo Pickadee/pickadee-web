@@ -10,6 +10,9 @@ const FIRST_EVENT = JSON.parse(readFileSync(path.join(import.meta.dirname, "shot
 
 const ALL = true;
 
+/** The app's classes that the phone's layout moves or hides. */
+const PHONE_CLASSES = [...new Set(readFileSync(path.join(import.meta.dirname, "phone.css"), "utf8").replace(/\/\*[\s\S]*?\*\//g, "").match(/\.[a-z][\w-]*/g))].map((c) => c.slice(1));
+
 /** @param {string} demo the address `demo.ts` is imported by */
 const edits = (demo) => ({
   "ui/src/lib/mock.ts": [
@@ -177,6 +180,10 @@ const edits = (demo) => ({
   // starts over. `&bursts` in the address opens the list of bursts too (the visitor's demo and its still
   // picture); the other screenshots keep the app's own start, with that list folded.
   "ui/src/lib/layout.svelte.ts": [['localStorage.getItem(KEY) ?? "null"', 'JSON.stringify({ v: LAYOUT_VERSION, inspHidden: false, railHidden: !new URLSearchParams(location.search).has("bursts") })']],
+  // An iPhone plays a clip in its own full-screen player unless told otherwise.
+  "ui/src/components/CullVideos.svelte": [["        <video\n", "        <video\n          playsinline\n"]],
+  // A phone's demo starts with the animal and its eye marked: its button is easily missed there.
+  "ui/src/lib/viewer/boxes.svelte.ts": [['localStorage.getItem(KEY) === "on"', '(localStorage.getItem(KEY) ?? (matchMedia("(max-width: 760px), (max-height: 500px)").matches ? "on" : "off")) === "on"']],
   "ui/src/views/Settings.svelte": [['" · developer server, mock data"', '" · web demo"']],
 });
 
@@ -189,11 +196,13 @@ export default function pickadeeDemo({ app, web }) {
   const list = edits(posix(path.join(import.meta.dirname, "demo.ts")));
   for (const [file, todo] of Object.entries(privateEdits)) list[file] = [...todo, ...(list[file] ?? [])];
   const seen = new Set();
+  const markup = [];
   return {
     name: "pickadee-demo",
     enforce: "pre",
     transform(code, id) {
       if (id.includes("?")) return null;
+      if (id.endsWith(".svelte")) markup.push(code);
       const file = posix(path.relative(app, id));
       const todo = list[file];
       if (!todo) return null;
@@ -208,6 +217,9 @@ export default function pickadeeDemo({ app, web }) {
     buildEnd() {
       const missed = Object.keys(list).filter((f) => !seen.has(f));
       if (missed.length) this.error(`app-demo: the build never loaded ${missed.join(", ")}: has the app moved them?`);
+      const used = new Set(markup.join("\n").match(/[a-z][\w-]*/g));
+      const gone = PHONE_CLASSES.filter((c) => !used.has(c));
+      if (gone.length) this.error(`app-demo: the app no longer has the class ${gone.join(", ")}. Update tools/app-demo/phone.css to its new code.`);
     },
     // The dev server gives the site's photos at /photos and its clip at /clips, as the site itself does beside /app.
     configureServer(server) {

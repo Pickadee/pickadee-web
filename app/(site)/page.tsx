@@ -3,7 +3,6 @@ import { EyeLens } from "@/components/EyeLens";
 import { Check, Down, Mark } from "@/components/Icons";
 import { Photo, type PhotoName } from "@/components/Photo";
 import { Shot } from "@/components/Shot";
-import { Trial } from "@/components/Trial";
 import { release, site } from "@/lib/site";
 
 // The second and third sit side by side on a phone (site.css).
@@ -146,7 +145,6 @@ export default function Home() {
 
         <section className="demo" id="try">
           <AppDemo />
-          <Trial />
         </section>
 
         <section className="space" id="space">

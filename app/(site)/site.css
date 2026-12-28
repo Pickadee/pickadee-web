@@ -94,52 +94,6 @@ kbd { display: inline-block; min-width: 1.7em; padding: 0.1em 0.45em; border: 1p
 .weigh .weigh__keep span { background: var(--keep); }
 .weigh b { display: block; color: var(--text); font: 600 clamp(1.5rem, 2.6vw, 2.5rem)/1.15 var(--display), sans-serif; letter-spacing: -0.02em; white-space: nowrap; }
 
-/* Your turn */
-.trial { padding-block: clamp(90px, 14vh, 170px) clamp(80px, 12vh, 140px); }
-/* The heading, the photo and its buttons fit one window together. */
-.trial { --desk: min(100% - 2 * var(--side), 1180px, (100svh - 270px) * 1.5); }
-.trial__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 10px 32px; width: var(--desk); max-width: none; margin: 0 auto 24px; padding: 0; scroll-margin-top: 24px; }
-.trial__head h2 { font-size: clamp(2rem, 3.4vw, 3rem); }
-.trial__head p { color: var(--muted); }
-.trial__head kbd { color: var(--text); }
-.desk { width: var(--desk); margin-inline: auto; }
-.desk__stage { position: relative; aspect-ratio: 3 / 2; overflow: hidden; border-radius: 14px; background: var(--panel); }
-.desk__stage--done { aspect-ratio: 3 / 1.1; min-height: 270px; }
-.desk__photo { position: absolute; inset: 0; animation: arrive 0.35s var(--out); }
-.desk__photo img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.55s var(--out); }
-@keyframes arrive { from { opacity: 0.2; transform: translateX(2.5%); } }
-.desk__ahead { position: absolute; visibility: hidden; width: 100%; }
-.desk__result { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 18px; padding: 24px; text-align: center; }
-.desk__result h3 { font-size: clamp(1.75rem, 4vw, 3rem); letter-spacing: -0.025em; }
-.desk__result p { max-width: 30rem; color: var(--muted); }
-.desk__keys { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 14px; }
-.verdict, .quiet { display: inline-flex; align-items: center; gap: 9px; min-height: 50px; padding: 0 18px; border-radius: 10px; font-weight: 600; transition: background-color 0.2s, color 0.2s, border-color 0.2s; }
-.verdict { border: 1px solid var(--line); background: var(--panel); }
-.verdict svg { color: var(--mark); }
-.verdict--keep { --mark: var(--keep); }
-.verdict--reject { --mark: var(--reject); }
-.verdict:hover:enabled { border-color: var(--mark); background: var(--raise); }
-.quiet { padding: 0 12px; color: var(--muted); font-weight: 500; }
-.quiet:hover:enabled { color: var(--text); }
-.desk__keys .verdict--keep { margin-right: auto; }
-button:disabled { cursor: default; opacity: 0.45; }
-.desk__strip { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 8px; margin-top: 16px; }
-.desk__strip li { position: relative; color: var(--muted); font-size: 0.8125rem; line-height: 1.4; }
-.desk__strip img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 6px; opacity: 0.55; transition: opacity 0.3s; }
-.desk__strip [aria-current] img { opacity: 1; outline: 2px solid var(--accent); outline-offset: 2px; }
-.desk__strip [data-verdict="keep"] img { opacity: 1; }
-.desk__strip [data-verdict="reject"] img { opacity: 0.3; }
-/* At the result every frame is back at full strength, beside what Pickadee says of it. */
-.desk__stage--done ~ .desk__strip li img { opacity: 1; }
-.desk__mark { position: absolute; top: 5px; left: 5px; display: grid; place-items: center; border-radius: 5px; background: var(--ground); }
-.desk__mark svg { box-sizing: content-box; padding: 3px; }
-[data-verdict="keep"] .desk__mark { color: var(--keep); }
-[data-verdict="reject"] .desk__mark { color: #ff9079; }
-.desk__truth { display: block; margin-top: 7px; }
-.desk__truth b { display: block; font-weight: 600; }
-.desk__truth--keep b { color: var(--keep); }
-.desk__truth--reject b { color: #ff9079; }
-
 /* The eye */
 .eye { display: grid; grid-template-columns: minmax(0, 1fr) 72vw; align-items: end; gap: clamp(28px, 4vw, 64px); }
 .lens-photo { --lens: clamp(170px, 24vw, 360px); position: relative; overflow: hidden; cursor: none; touch-action: pan-y; }
@@ -175,8 +129,6 @@ button:disabled { cursor: default; opacity: 0.45; }
 /* The app itself, in the page */
 /* "Try it" lands on the heading, so the window under it is whole. */
 .demo { --pad: clamp(90px, 14vh, 170px); padding-block: var(--pad) clamp(80px, 12vh, 140px); scroll-margin-top: calc(24px - var(--pad)); }
-.demo .trial { padding-block: 0; }
-.demo__desk { display: none; }
 .demo__head { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 40px; margin-bottom: 18px; }
 .demo__head h2 { font-size: clamp(2rem, 3.4vw, 3rem); }
 .demo__head p { flex: 1; min-width: 16rem; color: var(--muted); }
@@ -185,15 +137,21 @@ button:disabled { cursor: default; opacity: 0.45; }
    grows to its content, and the app's frame is laid out larger than it is drawn, so no minimum height.
    The 136px is the heading above and the keys below: on a 900px-tall screen the app is then at its own size. */
 .demo__window { --k: 1; width: min(100% - 2 * var(--side), 1440px, max(960px, (100svh - var(--bar) - 136px) * 1.6)); aspect-ratio: 16 / 10; min-height: 0; margin-inline: auto; overflow: hidden; overflow: clip; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); box-shadow: 0 40px 90px -50px #000; }
-.demo__window > button { display: block; width: 100%; height: 100%; }
+.demo__window > button { display: block; width: 100%; height: 100%; padding: 0; }
 .demo__window .shot { height: 100%; border: 0; border-radius: 0; box-shadow: none; }
 .demo__window iframe { display: block; width: calc(100% / var(--k)); height: calc(100% / var(--k)); border: 0; transform: scale(var(--k)); transform-origin: 0 0; }
 .demo__keys { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 26px; margin-top: 14px; padding-inline: var(--side); color: var(--muted); font-size: 0.9375rem; }
 .demo__keys kbd { margin-right: 6px; color: var(--text); }
-@media (min-width: 1000px) {
-  .demo__desk { display: block; }
-  .demo .trial { display: none; }
-}
+.demo__wide { display: contents; }
+.demo__tall { display: none; }
+/* A phone: the app over the whole page. */
+html:has(.demo__screen[open]) { overflow: hidden; }
+.demo__screen { inset: 0; width: 100vw; max-width: none; height: 100dvh; max-height: none; padding: 0; border: 0; background: var(--ground); }
+.demo__screen iframe { display: block; width: 100%; height: 100%; border: 0; }
+/* On the app's own window button, which does nothing in a browser, and in its title bar's colour. */
+.demo__screen > button { position: absolute; top: 0; right: 0; display: grid; place-items: center; width: 46px; height: 43px; padding: 0; background: #110f0d; color: var(--text); }
+.demo__screen > button:focus-visible { outline-offset: -4px; }
+@media (hover: none) { .demo__keys { display: none; } }
 
 /* The card */
 .card { padding-block: clamp(110px, 18vh, 210px) clamp(100px, 16vh, 190px); }
@@ -242,23 +200,15 @@ button:disabled { cursor: default; opacity: 0.45; }
   .bar { gap: 8px; }
   .bar nav a { padding: 0 8px; }
   .bar nav a:not([href="/docs/"]) { display: none; }
-  .trial { --desk: 100%; }
-  .trial__head { padding-inline: var(--side); }
   .split, .steps, .download__grid { grid-template-columns: minmax(0, 1fr); }
   .steps .shot { max-width: 420px; }
+  .demo__head p { flex-basis: 100%; }
+  .demo__window { width: min(100% - 2 * var(--side), 320px); aspect-ratio: 1 / 2; border-radius: 20px; }
+  .demo__wide, .demo__keys { display: none; }
+  .demo__tall { display: contents; }
 
-  .desk__stage { border-radius: 0; }
-  /* As tall as its text: the desktop ratio with its min-height would make it wider than the phone. */
-  .desk__stage--done { aspect-ratio: auto; min-height: 0; }
-  .desk__result { position: static; gap: 10px; }
-  .desk__result p { font-size: 0.9375rem; }
-  .desk__keys, .desk__strip { margin-inline: var(--side); }
-  .verdict { flex: 1; justify-content: center; }
-  .desk__keys .verdict--keep { margin-right: 0; }
-  .verdict kbd, .trial__head p { display: none; }
   .lens-photo { --lens: 128px; }
   .lens span { bottom: 8px; }
-  .desk__strip { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 
   .gains { grid-template-columns: minmax(0, 1fr); gap: 28px; }
   .weigh .weigh__keep { white-space: nowrap; }

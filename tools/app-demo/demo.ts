@@ -4,6 +4,7 @@
 // sharpness figures and the suggestion with its place in the burst are all the app's own.
 import sizes from "../../lib/photo-sizes.json";
 import data from "./shots.json";
+import "./phone.css";
 import type { BurstSummary, FactsView, Guess, PhotoAssessment, PhotoSummary, SceneResults, VideoSummary } from "../../../pickadee-desktop/ui/src/lib/api";
 
 type Name = keyof typeof sizes;

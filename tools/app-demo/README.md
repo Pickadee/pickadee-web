@@ -59,6 +59,14 @@ Days and times of day are made up in `picks.json`; nothing of the catalog's path
 Leave out a frame the engine got wrong (an eye marked on a tail, an animal it did not find or did not name): the
 demo shows the app at its real best, not its misses.
 
+## On a phone
+
+`phone.css` stacks the app's panels in a window up to 760 px wide: the photo, its burst, its details, with Keep and
+Reject at the bottom. It belongs to the demo only; the app has no such layout. It hides what needs a mouse or a
+keyboard, and the demo then starts with the animal and its eye marked. The site shows it over the whole screen, with
+its own close button on the app's last window button. After a new app version, look at every screen at 390 px: Cull's
+grid, photo and videos, the photo in full screen, Events and Settings.
+
 ## Screenshots
 
 They are the app's window as it is, never cropped or redrawn: to show an animal larger, `shots.mjs` uses a
@@ -75,7 +83,8 @@ corrected by hand has none, and the app then shows the name alone.
   maker's computer, cameras and places are in `private.mjs`, which Git ignores: it exists only on the
   maker's computer, and without it neither the build nor the dev server starts. Each replacement is
   an exact piece of text. When the app's code changes and a piece is no longer found, the build stops
-  and names it: update that entry, in `private.mjs` if it isn't in `plugin.mjs`.
+  and names it: update that entry, in `private.mjs` if it isn't in `plugin.mjs`. It also stops when the app no
+  longer has a class that `phone.css` names.
 - `build.mjs` ends by searching the built files for this computer's user name, host name, folders, the
   strings `private.mjs` lists and the patterns in the app's own `data/private-words.txt` (when that
   file is there), and fails if it finds one.
