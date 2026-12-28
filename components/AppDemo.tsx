@@ -43,7 +43,7 @@ export function AppDemo() {
     <>
       <div className="wrap demo__head">
         <h2>Try it <em>here</em></h2>
-        <p>This is Pickadee itself, on photos shrunk to load fast. The app opens your raws at full size. The demo is set to reject frames under 60% of their burst&rsquo;s sharpest, a line you choose in Settings. <span className="demo__tall">Pickadee is made for a computer: here its panels are stacked to fit your phone.</span></p>
+        <p>This is Pickadee on photos shrunk to load fast. <span className="demo__tall">Pickadee is made for a computer: the panels here are stacked to fit your phone.</span></p>
         <button type="button" className="button" onClick={start}>{run ? "Start again" : "Start the demo"}</button>
       </div>
       <div className="demo__window" ref={box}>
