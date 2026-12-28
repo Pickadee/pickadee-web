@@ -46,4 +46,4 @@
 
 - [Does Pickadee send my photos anywhere?](https://pickadee.org/docs/more/privacy.md): No. Pickadee goes online only to update itself and to fetch facts about a species.
 - [How does Pickadee update itself?](https://pickadee.org/docs/more/updates.md): Pickadee downloads new versions in the background and installs them when you click Restart to update.
-- [How do I connect an AI agent to Pickadee?](https://pickadee.org/docs/more/agents.md): Point an MCP client at pickadee.exe with the --mcp option and a copy of your catalog. Access is read-only.
+- [How do I connect an AI agent to Pickadee?](https://pickadee.org/docs/more/agents.md): Turn on AI agents in Settings, under Privacy, then give your MCP client the setup Pickadee copies.

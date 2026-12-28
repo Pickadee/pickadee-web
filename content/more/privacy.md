@@ -28,6 +28,6 @@ A Wikipedia link in Pickadee opens in your web browser, which then visits the si
 
 Open **Settings**, then **Privacy**, to see what is sent. **Report** there gathers the delays and errors of the last 30 days, without names. You can read it, copy it or save it as a file. Pickadee does not send it.
 
-Files you export or share are yours to send. If you connect an AI agent to Pickadee, the agent can send what it reads to its own provider.
+Files you export or share are yours to send. If you [let an AI agent in](/docs/more/agents), the agent can send what it reads to its own provider: details of your events, photos and life list, and the photos on screen only if you allow that too. It can also send photos to a program on your computer.
 
 If your library (the folder holding your photos) is on a network drive, Pickadee reads and writes your photos there.
