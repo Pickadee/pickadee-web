@@ -6,6 +6,7 @@
 		"dev": "cf dev",
 		"build": "cf build",
 		"deploy": "cf deploy",
+		"results": "cf d1 query aee09bda-e847-4f6f-8296-bbfec29546e5 --sql \"SELECT day, platform, count FROM wants ORDER BY day, platform; SELECT day, platform, email FROM emails ORDER BY day, email\"",
 		"check": "cf workers types && vp check",
 		"format": "vp fmt",
 		"test": "vp test",

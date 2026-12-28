@@ -88,7 +88,7 @@ to try it, not `npm run dev`. `zod` is held at 4.1.12 in `package.json`: Nextra 
 | `components/Shot.tsx` | A screenshot from `public/shots` |
 | `components/EyeLens.tsx` | The lens at 100% |
 | `components/Interest.tsx` | "I want it on Windows / Mac", at the top and in the download section |
-| `interest/` | The small Cloudflare service behind it: it counts the clicks and keeps the email addresses. `npm test` and `cf deploy` there |
+| `interest/` | The small Cloudflare service behind it: it counts the clicks and keeps the email addresses. `npm test` and `cf deploy` there, and `npm run results` prints the counts per day and the addresses |
 
 ## Contributing
 
