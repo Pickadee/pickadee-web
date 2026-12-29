@@ -39,7 +39,7 @@ npm run build    # the whole site, into out/
 
 - Run `npm run check` and `npm run build`, and look at what you changed in a browser, at the width of a computer and of a phone (about 390 px).
 - State the source and licence of any code, font or picture you add, in `THIRD-PARTY-NOTICES.md`. It must be compatible with the AGPL-3.0, and nothing under non-commercial or research-only terms goes in.
-- Write for a beginner: plain words, short sentences, little text.
+- Write for a beginner: plain words, short sentences, little text. Say a thing once on the page, and cut every word that does no work.
 - A title, headline or tagline is short and catchy, and says what the visitor gains: `Pickadee: culling made easy`. No platform, version or technical detail in it.
 - Name Windows only where the reader needs it: the download button, installing, and what Windows itself does. Pickadee will come to other platforms.
 

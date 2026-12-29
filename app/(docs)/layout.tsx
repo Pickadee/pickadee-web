@@ -11,7 +11,7 @@ import "./docs.css";
 // The help pages: Nextra's docs layout in the site's colours. The pages themselves are Markdown in
 // content/, copied from help/ by tools/docs/sync.mjs.
 const title = "Pickadee help";
-const description = "Answers to the questions photographers ask about Pickadee: importing a card, culling bursts, disk space, species names and the life list.";
+const description = "Short answers about Pickadee, from importing a card to your life list.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),

@@ -4,8 +4,7 @@ import { faces } from "../fonts";
 import "./site.css";
 
 const title = "Pickadee: culling made easy";
-const description =
-  "Pickadee sorts your wildlife photos into keeps and rejects and shows how much disk space the rejects take. It is free and open source, and it runs on your own computer.";
+const description = "Photo culling sucks. Pickadee picks your best wildlife shots.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
