@@ -114,14 +114,14 @@ kbd { display: inline-block; min-width: 1.7em; padding: 0.1em 0.45em; border: 1p
 
 /* The eye */
 .eye { display: grid; grid-template-columns: minmax(0, 1fr) 72vw; align-items: end; gap: clamp(28px, 4vw, 64px); }
-.lens-photo { --lens: clamp(170px, 24vw, 360px); position: relative; overflow: hidden; cursor: none; touch-action: pan-y; }
-.lens-photo > img { width: 100%; }
-.lens-photo:focus-visible { outline-offset: -4px; }
-.lens { position: absolute; width: var(--lens); height: var(--lens); border: 3px solid var(--text); border-radius: 50%; background-color: #17181b; background-repeat: no-repeat; box-shadow: 0 18px 50px rgb(0 0 0 / 0.45); transform: translate(calc(-50% + var(--lens) * var(--beside, 0) * var(--dir, 1)), -50%); pointer-events: none; }
-/* Under a finger the lens sits beside the spot it shows, on the side with more room (--dir, from EyeLens),
-   so neither the finger nor the lens hides the animal. */
-@media (pointer: coarse) { .lens { --beside: 0.7; } }
-.lens span { position: absolute; left: 50%; bottom: 14px; padding: 2px 10px; border-radius: 99px; background: var(--ground); font-size: 0.8125rem; font-weight: 500; transform: translateX(-50%); }
+.zoom-photo { display: block; position: relative; overflow: hidden; width: 100%; padding: 0; border: 0; background: #17181b; color: inherit; font: inherit; cursor: zoom-in; }
+.zoom-photo[aria-pressed="true"] { cursor: zoom-out; }
+.zoom-photo > img { width: 100%; }
+.zoom-photo:focus-visible { outline-offset: -4px; }
+/* The whole photo at one photo pixel per screen pixel, its eye (the transform, from EyeZoom) at the middle. */
+.zoom-photo__full { position: absolute; left: 50%; top: 50%; background-size: 100% 100%; }
+.zoom-photo__tag { position: absolute; left: 14px; bottom: 14px; display: flex; align-items: center; gap: 8px; padding: 4px 12px; border-radius: 99px; background: var(--ground); font-size: 0.8125rem; font-weight: 500; }
+@media (pointer: coarse) { .zoom-photo__tag kbd { display: none; } }
 .eye__text { order: -1; padding: 0 0 8px var(--side); }
 .eye__text p { margin-top: 18px; color: var(--muted); }
 .eye__text a { color: var(--text); }
@@ -225,8 +225,7 @@ html:has(.demo__screen[open]) { overflow: hidden; }
   .demo__wide, .demo__keys { display: none; }
   .demo__tall { display: contents; }
 
-  .lens-photo { --lens: 128px; }
-  .lens span { bottom: 8px; }
+  .zoom-photo__tag { left: 8px; bottom: 8px; }
 
   .gains { grid-template-columns: minmax(0, 1fr); gap: 28px; }
   .weigh .weigh__keep { white-space: nowrap; }

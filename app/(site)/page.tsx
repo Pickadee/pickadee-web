@@ -1,5 +1,5 @@
 import { AppDemo } from "@/components/AppDemo";
-import { EyeLens } from "@/components/EyeLens";
+import { EyeZoom } from "@/components/EyeZoom";
 import { Interest } from "@/components/Interest";
 import { Check, Down, Mark } from "@/components/Icons";
 import { Photo, type PhotoName } from "@/components/Photo";
@@ -136,7 +136,7 @@ export default function Home() {
         </section>
 
         <section className="eye" id="eye">
-          <EyeLens />
+          <EyeZoom />
           <div className="eye__text">
             <h2>Is the eye <em>sharp</em>?</h2>
             <p>Pickadee finds a bird&rsquo;s eye and measures how sharp it is. Press <kbd>Z</kbd> to see it at full size. For other animals, it measures the whole animal or the eye you mark.</p>

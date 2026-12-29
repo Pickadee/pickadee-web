@@ -15,7 +15,7 @@ type Props = {
 /** A photo made by tools/build_photos.mjs, in whichever width the screen needs. */
 export function Photo({ name, alt, shown, eager, className, style }: Props) {
   const { width, height, widths, v } = sizes[name];
-  // The full-size copy is for the lens only.
+  // The full-size copy is for the view at 100% only.
   const offered = widths.filter((w) => w < 5000);
   return (
     <img
