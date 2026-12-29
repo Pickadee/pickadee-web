@@ -24,8 +24,7 @@ npm run build    # the whole site, into out/
 
 - Commit keys, personal details, or photos that are private or carry a location. With the app's repository beside this one, `python ..\pickadee-desktop\tools\check_public.py --repo . --history` looks for them.
 - Show anything of the maker's own: no computer, camera, folder, place or personal figure. Numbers are round and general, and the demo's events have made-up names.
-- Claim something the released app doesn't do. `lib/site.ts` holds the released version.
-- Tell the page's visitor what Pickadee doesn't do yet, or narrow a sentence to fit the current version. Much of it is being worked on. Where a feature stops is for the help pages.
+- Narrow the page's copy to what the current version does (`an animal's eye`, not `a bird's eye`), or tell the visitor what Pickadee doesn't do yet.
 - Write that Pickadee never deletes a photo: it clears the card after an import whose every copy has been checked. It deletes nothing from the library.
 - Add analytics, a tracker, a cookie, or a script or font loaded from another site.
 - Crop a photo, cover it, or redraw a screenshot. A screenshot is the app's whole window as it is.
@@ -40,6 +39,7 @@ npm run build    # the whole site, into out/
 
 - Run `npm run check` and `npm run build`, and look at what you changed in a browser, at the width of a computer and of a phone (about 390 px).
 - State the source and licence of any code, font or picture you add, in `THIRD-PARTY-NOTICES.md`. It must be compatible with the AGPL-3.0, and nothing under non-commercial or research-only terms goes in.
+- Write the page for the Pickadee of its public release: everything it will do then, said in full. The help pages are where the released version is described exactly.
 - Write for a beginner: plain words, short sentences, little text. Say a thing once on the page, and cut every word that does no work.
 - A title, headline or tagline is short and catchy, and says what the visitor gains: `Pickadee: culling made easy`. No platform, version or technical detail in it.
 - Name Windows only where the reader needs it: the download button, installing, and what Windows itself does. Pickadee will come to other platforms.

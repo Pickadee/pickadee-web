@@ -17,7 +17,7 @@ const SPECIES: { photo: PhotoName; name: string; latin: string; alt: string }[] 
 /** What stands under the opening, in the maker's words. Two of them lead to the help page that backs them. */
 const NOTES: [note: string, help?: string][] = [["Free"], ["No account"], ["Privacy first", "/docs/more/privacy/"], ["Works offline", "/docs/start/install/"]];
 
-// Every feature below is in the released app named in lib/site.ts: check them again when the version changes.
+// The page describes Pickadee as it will be at its public release (AGENTS.md): never cut a feature back to what the current version does.
 // Three to a section, and six for the culling itself: the rest is in the help, which each section links to.
 type Feature = [title: string, text: React.ReactNode];
 
@@ -139,7 +139,7 @@ export default function Home() {
           <EyeZoom />
           <div className="eye__text">
             <h2>Is the eye <em>sharp</em>?</h2>
-            <p>Pickadee finds a bird&rsquo;s eye and measures how sharp it is. Press <kbd>Z</kbd> to see it at full size.</p>
+            <p>Pickadee finds an animal&rsquo;s eye and measures how sharp it is. Press <kbd>Z</kbd> to see it at full size.</p>
             <p>A shut eye or an animal cut off by the frame is yours to judge. <a href="/docs/cull/sharpness/">How does Pickadee judge sharpness?</a></p>
           </div>
         </section>

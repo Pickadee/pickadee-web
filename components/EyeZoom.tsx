@@ -6,7 +6,7 @@ import { Photo } from "./Photo";
 
 const FULL = { url: `/photos/kingfisher-6-6192.webp?v=${sizes["kingfisher-6"].v}`, width: 6192, height: 4128 };
 /** The kingfisher's eye, as a fraction of the photo (where Pickadee's engine found it, tools/app-demo/shots.json).
- * A bird, because the app finds the eye of birds only. The frame is the one Pickadee measured the sharpest eye
+ * The frame is the one Pickadee measured the sharpest eye
  * on, of every kingfisher frame of that outing in the maker's catalog. */
 const EYE = { x: 0.4313, y: 0.4242 };
 
