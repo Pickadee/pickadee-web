@@ -139,7 +139,7 @@ export default function Home() {
           <EyeZoom />
           <div className="eye__text">
             <h2>Is the eye <em>sharp</em>?</h2>
-            <p>Pickadee finds a bird&rsquo;s eye and measures how sharp it is. Press <kbd>Z</kbd> to see it at full size. For other animals, it measures the whole animal or the eye you mark.</p>
+            <p>Pickadee finds a bird&rsquo;s eye and measures how sharp it is. Press <kbd>Z</kbd> to see it at full size.</p>
             <p>A shut eye or an animal cut off by the frame is yours to judge. <a href="/docs/cull/sharpness/">How does Pickadee judge sharpness?</a></p>
           </div>
         </section>

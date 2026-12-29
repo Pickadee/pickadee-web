@@ -25,6 +25,7 @@ npm run build    # the whole site, into out/
 - Commit keys, personal details, or photos that are private or carry a location. With the app's repository beside this one, `python ..\pickadee-desktop\tools\check_public.py --repo . --history` looks for them.
 - Show anything of the maker's own: no computer, camera, folder, place or personal figure. Numbers are round and general, and the demo's events have made-up names.
 - Claim something the released app doesn't do. `lib/site.ts` holds the released version.
+- Tell the page's visitor what Pickadee doesn't do yet, or narrow a sentence to fit the current version. Much of it is being worked on. Where a feature stops is for the help pages.
 - Write that Pickadee never deletes a photo: it clears the card after an import whose every copy has been checked. It deletes nothing from the library.
 - Add analytics, a tracker, a cookie, or a script or font loaded from another site.
 - Crop a photo, cover it, or redraw a screenshot. A screenshot is the app's whole window as it is.
