@@ -118,10 +118,28 @@ kbd { display: inline-block; min-width: 1.7em; padding: 0.1em 0.45em; border: 1p
 .zoom-photo[aria-pressed="true"] { cursor: zoom-out; }
 .zoom-photo > img { width: 100%; }
 .zoom-photo:focus-visible { outline-offset: -4px; }
+/* Under the mouse the outline would read as one of Pickadee's marks, which have its colour. */
+.zoom-photo:focus-visible:hover { outline: none; }
 /* The whole photo at one photo pixel per screen pixel, its eye (the transform, from EyeZoom) at the middle. */
 .zoom-photo__full { position: absolute; left: 50%; top: 50%; background-size: 100% 100%; }
 .zoom-photo__tag { position: absolute; left: 14px; bottom: 14px; display: flex; align-items: center; gap: 8px; padding: 4px 12px; border-radius: 99px; background: var(--ground); font-size: 0.8125rem; font-weight: 500; }
-@media (pointer: coarse) { .zoom-photo__tag kbd { display: none; } }
+.zoom-photo__fit { position: absolute; inset: 0; }
+/* What Pickadee found, drawn as the app draws it on a photo: the animal's corners and name, and its eye. */
+.found { position: absolute; }
+.found i { position: absolute; width: min(22px, 30%); height: min(22px, 30%); border: 0 solid var(--accent); filter: drop-shadow(0 0 1px rgb(0 0 0 / 0.75)); }
+.found i:nth-of-type(1) { left: -1px; top: -1px; border-width: 2.5px 0 0 2.5px; border-top-left-radius: 10px; }
+.found i:nth-of-type(2) { right: -1px; top: -1px; border-width: 2.5px 2.5px 0 0; border-top-right-radius: 10px; }
+.found i:nth-of-type(3) { left: -1px; bottom: -1px; border-width: 0 0 2.5px 2.5px; border-bottom-left-radius: 10px; }
+.found i:nth-of-type(4) { right: -1px; bottom: -1px; border-width: 0 2.5px 2.5px 0; border-bottom-right-radius: 10px; }
+.found__name { position: absolute; left: 0; bottom: calc(100% + 8px); padding: 3px 9px; border-radius: 6px; background: rgb(14 12 11 / 0.82); font-size: 12.5px; font-weight: 500; line-height: 1.5; white-space: nowrap; }
+.found-eye { position: absolute; width: var(--side); height: var(--side); border: 1.5px solid var(--accent); border-radius: 4px; box-shadow: 0 0 0 1px rgb(0 0 0 / 0.45); transform: translate(-50%, -50%); }
+.found-eye span { position: absolute; left: -1.5px; bottom: calc(100% + 6px); padding: 3px 8px; border-radius: 6px; background: var(--accent); color: var(--ground); font-size: 11px; font-weight: 600; line-height: 1.5; white-space: nowrap; }
+/* A phone has no Z key: there the page says tap. */
+.by-touch { display: none; }
+@media (pointer: coarse) {
+  .by-key { display: none; }
+  .by-touch { display: revert; }
+}
 .eye__text { order: -1; padding: 0 0 8px var(--side); }
 .eye__text p { margin-top: 18px; color: var(--muted); }
 .eye__text a { color: var(--text); }

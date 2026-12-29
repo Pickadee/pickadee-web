@@ -9,8 +9,14 @@ const FULL = { url: `/photos/kingfisher-6-6192.webp?v=${sizes["kingfisher-6"].v}
  * The frame is the one Pickadee measured the sharpest eye
  * on, of every kingfisher frame of that outing in the maker's catalog. */
 const EYE = { x: 0.4313, y: 0.4242 };
+/** The animal's box and the eye box's side in photo pixels, from the same place. */
+const ANIMAL = { left: 0.3847, top: 0.4091, right: 0.475, bottom: 0.5733 };
+const EYE_BOX = 40;
 
-/** The kingfisher, fitted or at 100% at its eye (one photo pixel per screen pixel), as the app's Z key shows it. */
+const percent = (v: number) => `${v * 100}%`;
+
+/** The kingfisher, fitted or at 100% at its eye (one photo pixel per screen pixel), as the app's Z key shows it,
+ * with the marks the app draws on a photo (RawView.svelte there): the animal's corners and name, and its eye. */
 export function EyeZoom() {
   const box = useRef<HTMLButtonElement>(null);
   const [zoomed, setZoomed] = useState(false);
@@ -52,18 +58,32 @@ export function EyeZoom() {
       onKeyDown={(e) => e.key.toLowerCase() === "z" && setZoomed((z) => !z)}
     >
       <Photo name="kingfisher-6" alt="A common kingfisher perched on the tip of a pale stick in the sun, small in the photo, seen from the side" shown="(min-width: 1000px) 72vw, 100vw" />
-      {zoomed && (
+      <span
+        className={zoomed ? "zoom-photo__full" : "zoom-photo__fit"}
+        style={zoomed ? {
+          width: w,
+          height: h,
+          backgroundImage: [`url(${FULL.url})`, small && `url("${small}")`].filter(Boolean).join(", "),
+          transform: `translate(${-EYE.x * w}px, ${-EYE.y * h}px)`,
+        } : undefined}
+      >
         <span
-          className="zoom-photo__full"
-          style={{
-            width: w,
-            height: h,
-            backgroundImage: [`url(${FULL.url})`, small && `url("${small}")`].filter(Boolean).join(", "),
-            transform: `translate(${-EYE.x * w}px, ${-EYE.y * h}px)`,
-          }}
-        />
-      )}
-      <span className="zoom-photo__tag"><kbd>Z</kbd>{zoomed ? "Fit" : "100% at the eye"}</span>
+          className="found"
+          aria-hidden="true"
+          style={{ left: percent(ANIMAL.left), top: percent(ANIMAL.top), width: percent(ANIMAL.right - ANIMAL.left), height: percent(ANIMAL.bottom - ANIMAL.top) }}
+        >
+          <i /><i /><i /><i />
+          {/* On the fitted photo the name would lie under the eye's tag. */}
+          {zoomed && <span className="found__name">Common kingfisher</span>}
+        </span>
+        <span
+          className="found-eye"
+          style={{ left: percent(EYE.x), top: percent(EYE.y), ["--side" as string]: zoomed ? `max(16px, ${EYE_BOX / ratio}px)` : "16px" }}
+        >
+          <span>Eye · sharp</span>
+        </span>
+      </span>
+      <span className="zoom-photo__tag"><kbd className="by-key">Z</kbd><kbd className="by-touch">Tap</kbd>{zoomed ? "Fit" : "100% at the eye"}</span>
     </button>
   );
 }
